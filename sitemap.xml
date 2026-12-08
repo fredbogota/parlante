@@ -1,42 +1,134 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-    <url>
-        <loc>https://www.fibrahogar.co/</loc>
-        <priority>1.0</priority>
-    </url>
+  <!-- PORTADA PRINCIPAL -->
+  <url>
+    <loc>https://www.fibrahogar.co/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
 
-    <url>
-        <loc>https://www.fibrahogar.co/internet-hogar/</loc>
-    </url>
+  <!-- ECOSISTEMA CLARO HOGAR, LOCAL Y SOPORTE -->
+  <url>
+    <loc>https://www.fibrahogar.co/internet-hogar/fibra-claro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/claro-medellin/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/pqr-claro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
 
-    <url>
-        <loc>https://www.fibrahogar.co/planes-moviles</loc>
-    </url>
+  <!-- ECOSISTEMA CLARO EMPRESAS (6 PÁGINAS) -->
+  <url>
+    <loc>https://www.fibrahogar.co/claro-empresas/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/claro-empresas/internet-dedicado/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/claro-empresas/claro-cloud/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/claro-empresas/ciberseguridad/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/claro-empresas/comunicaciones-unificadas/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/claro-empresas/planes-moviles-empresas/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
 
-    <url>
-        <loc>https://www.fibrahogar.co/PQR/</loc>
-    </url>
+  <!-- INTERNET HOGAR, MÓVILES Y SOPORTE GENERAL -->
+  <url>
+    <loc>https://www.fibrahogar.co/internet-hogar/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/internet-hogar/internet-hogar-precios/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/internet-hogar/planes-fibra-optica/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/internet-hogar/fibra-movistar/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/internet-hogar/internet-hogar-para-gamers/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/planes-moviles/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/PQR/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
 
-    <url>
-        <loc>https://www.fibrahogar.co/blog</loc>
-    </url>
-
-    <url>
-        <loc>https://www.fibrahogar.co/terminosycondiciones</loc>
-    </url>
-
-    <!-- Secciones internas del home -->
-    <url>
-        <loc>https://www.fibrahogar.co/planes</loc>
-    </url>
-
-    <url>
-        <loc>https://www.fibrahogar.co/beneficios</loc>
-    </url>
-
-    <url>
-        <loc>https://www.fibrahogar.co/help</loc>
-    </url>
+  <!-- BLOG Y LEGALES -->
+  <url>
+    <loc>https://www.fibrahogar.co/blog/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/blog/cancelar-internet-sin-clausula/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/terminos-y-condiciones/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
 
 </urlset>
