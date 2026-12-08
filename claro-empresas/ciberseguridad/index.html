@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ciberseguridad Claro Empresas 2026–2027 | Claro SASE, SOC 24/7, Scitum y Seguridad Móvil Lookout</title>
+  <meta name="description" content="Protege tu empresa con Ciberseguridad Claro Colombia: arquitectura Zero Trust Claro SASE (FWaaS y ZTNA), Centro de Operaciones de Seguridad SOC 24/7, Seguridad en Aplicaciones (Scitum), Protección de Marca y Seguridad Móvil Lookout." />
+  <meta name="keywords" content="ciberseguridad claro empresas, claro sase colombia, soc claro empresas, seguridad aplicaciones scitum claro, proteccion de marca claro, seguridad movil lookout claro" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://www.fibrahogar.co/claro-empresas/ciberseguridad/" />
+  <link rel="icon" href="/assets/logoclaro.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.fibrahogar.co/" },
+          { "@type": "ListItem", "position": 2, "name": "Claro Empresas", "item": "https://www.fibrahogar.co/claro-empresas/" },
+          { "@type": "ListItem", "position": 3, "name": "Ciberseguridad", "item": "https://www.fibrahogar.co/claro-empresas/ciberseguridad/" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Ciberseguridad Corporativa Claro Empresas (SASE, SOC y Lookout)",
+        "serviceType": "Seguridad Informática Gestionada, Zero Trust SASE, SOC 24/7, Pruebas en Aplicaciones y Seguridad Móvil",
+        "provider": { "@type": "Organization", "name": "FibraHogar - Claro Empresas Colombia" },
+        "areaServed": "Colombia"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es la arquitectura Claro SASE (Secure Access Service Edge)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es una plataforma de seguridad en la nube que integra Firewall como Servicio (FWaaS) y acceso Zero Trust (ZTNA) para proteger usuarios, aplicaciones y datos desde cualquier ubicación sin depender de VPN tradicionales."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué cubre el Centro de Operaciones de Seguridad (SOC) de Claro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El SOC monitorea eventos de seguridad 24/7, correlaciona amenazas con técnicas avanzadas de análisis y ejecuta acciones de respuesta rápida ante incidentes para reducir el tiempo de exposición."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué protege Seguridad Móvil Claro Lookout en los celulares corporativos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Claro Lookout protege dispositivos empresariales con sistemas operativos Android, iOS y Chrome OS contra phishing, smishing (mensajes fraudulentos) y sitios maliciosos mediante filtrado de contenido web."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+
+    :root {
+      --claro-red: #DA291C;
+      --claro-red-hover: #B81D13;
+      --claro-red-soft: #FDECEB;
+      --claro-yellow: #F5B400;
+      --claro-green-wa: #25D366;
+      --claro-green-dark: #1DA851;
+      --charcoal-950: #1A1C1F;
+      --charcoal-900: #24272B;
+      --charcoal-800: #33373D;
+      --gray-700: #4A4F57;
+      --gray-600: #5E646E;
+      --gray-500: #767D88;
+      --gray-300: #D4D8DF;
+      --gray-200: #E5E7EB;
+      --gray-150: #ECEEF1;
+      --gray-100: #F4F5F7;
+      --gray-50: #F9FAFB;
+      --white: #FFFFFF;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+      --shadow-sm: 0 2px 10px rgba(26, 28, 31, 0.05);
+      --shadow-md: 0 10px 28px -6px rgba(26, 28, 31, 0.10);
+      --shadow-lg: 0 20px 44px -12px rgba(26, 28, 31, 0.18);
+      --transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--charcoal-900);
+      background-color: var(--white);
+      line-height: 1.55;
+    }
+    body { overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    button, input, select, textarea { font-family: inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--claro-red); outline-offset: 2px;
+    }
+    .container { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+    /* TOP UTILITY BAR + NAVBAR */
+    .top-utility-bar { background: var(--gray-150); border-bottom: 1px solid var(--gray-200); font-size: 0.76rem; color: var(--gray-600); }
+    .top-utility-inner { display: flex; align-items: center; justify-content: space-between; min-height: 36px; gap: 14px; padding: 4px 0; }
+    .segment-links { display: flex; align-items: center; gap: 18px; list-style: none; flex-wrap: wrap; }
+    .segment-links a { font-weight: 600; padding: 4px 0; position: relative; transition: color 0.2s ease; }
+    .segment-links a:hover { color: var(--claro-red); }
+    .segment-links a.active-segment { color: var(--charcoal-950); font-weight: 800; }
+    .segment-links a.active-segment::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: var(--claro-red); }
+    .utility-right { display: flex; align-items: center; gap: 16px; font-weight: 600; }
+    .utility-badge { display: inline-flex; align-items: center; gap: 6px; color: var(--charcoal-800); }
+    .utility-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--claro-red); }
+    .utility-wa-link { display: inline-flex; align-items: center; gap: 6px; color: var(--charcoal-950); font-weight: 800; }
+    .utility-wa-link:hover { color: var(--claro-green-dark); }
+
+    .navbar { position: sticky; top: 0; z-index: 1000; background: linear-gradient(180deg, #F6F7F9 0%, #FFFFFF 100%); border-bottom: 1px solid var(--gray-200); box-shadow: var(--shadow-sm); }
+    .navbar-inner { height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand-logo { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .brand-logo-img { height: 42px; width: auto; object-fit: contain; mix-blend-mode: multiply; }
+    .brand-fallback { display: none; align-items: baseline; gap: 4px; }
+    .brand-fallback.visible { display: inline-flex; }
+    .brand-fallback-claro { font-size: 1.45rem; font-weight: 800; color: var(--claro-red); letter-spacing: -0.03em; }
+    .brand-fallback-sub { font-size: 0.94rem; font-weight: 700; color: var(--charcoal-800); }
+
+    .nav-menu { display: flex; align-items: center; gap: 4px; list-style: none; height: 100%; }
+    .nav-item { position: relative; height: 100%; display: flex; align-items: center; }
+    .nav-link { font-size: 0.85rem; font-weight: 600; color: var(--charcoal-800); padding: 10px 13px; border-radius: 6px; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; transition: var(--transition); }
+    .nav-link:hover { color: var(--claro-red); background: rgba(218, 41, 28, 0.05); }
+    .nav-link.active-tab { background: var(--claro-red); color: var(--white); height: 100%; border-radius: 0; padding: 0 18px; font-weight: 700; }
+    .nav-link.active-tab:hover { background: var(--claro-red-hover); color: var(--white); }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .btn-pill-outline { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-size: 0.82rem; font-weight: 700; color: var(--charcoal-900); padding: 9px 16px; border-radius: var(--radius-pill); border: 1.5px solid var(--gray-300); background: var(--white); white-space: nowrap; cursor: pointer; transition: var(--transition); }
+    .btn-pill-outline:hover { border-color: var(--charcoal-800); background: var(--gray-100); }
+    .btn-pill-red { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.84rem; font-weight: 700; color: var(--white); padding: 10px 20px; border-radius: var(--radius-pill); background: var(--claro-red); border: 1.5px solid var(--claro-red); white-space: nowrap; cursor: pointer; transition: var(--transition); }
+    .btn-pill-red:hover { background: var(--claro-red-hover); border-color: var(--claro-red-hover); transform: translateY(-1px); box-shadow: 0 6px 18px rgba(218, 41, 28, 0.28); }
+    .btn-pill-white { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.84rem; font-weight: 800; color: var(--charcoal-950); padding: 10px 20px; border-radius: var(--radius-pill); background: var(--white); border: 1.5px solid var(--white); white-space: nowrap; cursor: pointer; transition: var(--transition); }
+    .btn-pill-white:hover { background: var(--gray-100); }
+    .btn-hero-secondary { display: inline-flex; align-items: center; gap: 7px; padding: 10px 20px; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.45); color: var(--white); font-size: 0.84rem; font-weight: 700; background: rgba(255,255,255,0.08); transition: var(--transition); }
+    .btn-hero-secondary:hover { background: rgba(255,255,255,0.18); border-color: var(--white); }
+
+    .mobile-toggle { display: none; width: 42px; height: 42px; border-radius: var(--radius-sm); border: 1px solid var(--gray-300); background: var(--white); align-items: center; justify-content: center; cursor: pointer; color: var(--charcoal-900); }
+
+    /* BREADCRUMB */
+    .breadcrumb-bar { background: var(--gray-50); border-bottom: 1px solid var(--gray-200); padding: 10px 0; font-size: 0.78rem; color: var(--gray-600); }
+    .breadcrumb-list { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; list-style: none; }
+    .breadcrumb-list a:hover { color: var(--claro-red); text-decoration: underline; }
+    .breadcrumb-list li[aria-current="page"] { color: var(--charcoal-950); font-weight: 700; }
+
+    /* HERO PÁGINAS HIJAS */
+    .page-hero { position: relative; background: var(--charcoal-950); color: var(--white); padding: 54px 0 60px; overflow: hidden; }
+    .page-hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; z-index: 0; }
+    .page-hero-overlay { position: absolute; inset: 0; z-index: 1; background: linear-gradient(95deg, rgba(20,22,25,0.95) 0%, rgba(26,28,31,0.88) 54%, rgba(26,28,31,0.55) 100%); }
+    .hero-split { position: relative; z-index: 5; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .hero-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #E5E7EB; margin-bottom: 12px; }
+    .hero-kicker-bar { width: 24px; height: 3px; background: var(--claro-yellow); border-radius: 2px; }
+    .hero-title { font-size: clamp(1.85rem, 3.1vw, 2.7rem); font-weight: 800; line-height: 1.14; letter-spacing: -0.02em; color: var(--white); margin-bottom: 14px; }
+    .hero-title span { color: var(--claro-yellow); }
+    .hero-desc { font-size: 0.98rem; color: #D8DCE2; max-width: 600px; margin-bottom: 22px; }
+    .hero-metrics { display: flex; flex-wrap: wrap; gap: 22px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.14); margin-top: 18px; }
+    .metric-box strong { display: block; font-size: 1.1rem; font-weight: 800; color: var(--white); }
+    .metric-box span { font-size: 0.76rem; color: #C5CBD4; }
+
+    /* CALLBACK INLINE */
+    .callback-box { max-width: 520px; margin-bottom: 10px; }
+    .callback-hint { display: inline-flex; align-items: center; gap: 7px; font-size: 0.76rem; font-weight: 700; color: #86EFAC; margin-bottom: 7px; }
+    .callback-row { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; }
+    .callback-input { flex: 1; height: 42px; border-radius: var(--radius-pill); border: 1px solid rgba(255,255,255,0.25); background: var(--white); color: var(--charcoal-950); padding: 0 16px; font-size: 0.86rem; }
+    .btn-callback-white { height: 42px; padding: 0 20px; border-radius: var(--radius-pill); border: none; background: var(--white); color: var(--charcoal-950); font-size: 0.84rem; font-weight: 800; cursor: pointer; white-space: nowrap; transition: var(--transition); }
+    .btn-callback-white:hover { background: var(--claro-green-dark); color: var(--white); }
+    .callback-consent { display: flex; align-items: flex-start; gap: 7px; font-size: 0.72rem; color: #C5CBD4; line-height: 1.35; cursor: pointer; }
+    .callback-consent input { margin-top: 2px; accent-color: var(--claro-red); }
+
+    /* HERO LEAD FORM CARD */
+    .lead-card { background: var(--white); color: var(--charcoal-950); border-radius: var(--radius-lg); padding: 26px 24px; box-shadow: var(--shadow-lg); border-top: 4px solid var(--claro-red); }
+    .lead-card h2, .lead-card h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 4px; color: var(--charcoal-950); }
+    .lead-card .sub { font-size: 0.82rem; color: var(--gray-600); margin-bottom: 14px; }
+    .form-group { margin-bottom: 11px; }
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .form-label { display: block; font-size: 0.74rem; font-weight: 700; color: var(--charcoal-800); margin-bottom: 4px; }
+    .form-control { width: 100%; height: 40px; padding: 0 12px; border-radius: var(--radius-sm); border: 1px solid var(--gray-300); background: var(--gray-50); font-size: 0.84rem; color: var(--charcoal-950); transition: var(--transition); }
+    .form-control:focus { border-color: var(--claro-red); background: var(--white); outline: none; }
+    .form-legal { font-size: 0.71rem; color: var(--gray-500); text-align: center; margin-top: 8px; }
+
+    /* SUBNAV ANCLAS INTERNAS */
+    .subnav-strip { background: var(--white); border-bottom: 1px solid var(--gray-200); padding: 12px 0; }
+    .subnav-links { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .subnav-pill { padding: 7px 15px; border-radius: var(--radius-pill); background: var(--gray-100); border: 1px solid var(--gray-200); font-size: 0.81rem; font-weight: 700; color: var(--charcoal-800); transition: var(--transition); }
+    .subnav-pill:hover { background: var(--claro-red); border-color: var(--claro-red); color: var(--white); }
+
+    /* SECCIONES Y GRILLAS */
+    .section { padding: 62px 0; }
+    .section-gray { background: var(--gray-100); border-top: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200); }
+    .section-dark { background: linear-gradient(180deg, #24272B 0%, #1A1C1F 100%); color: var(--white); }
+    .section-header { text-align: center; max-width: 760px; margin: 0 auto 36px; }
+    .section-kicker { display: inline-block; font-size: 0.73rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--claro-red); margin-bottom: 6px; }
+    .section-title { font-size: clamp(1.5rem, 2.4vw, 2.1rem); font-weight: 800; color: var(--charcoal-950); letter-spacing: -0.02em; margin-bottom: 8px; }
+    .section-dark .section-title { color: var(--white); }
+    .section-subtitle { font-size: 0.94rem; color: var(--gray-600); }
+    .section-dark .section-subtitle { color: #C5CBD4; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+
+    /* CARDS CORPORATIVAS */
+    .corp-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 26px 22px; display: flex; flex-direction: column; box-shadow: var(--shadow-sm); transition: var(--transition); position: relative; }
+    .corp-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--gray-300); }
+    .corp-card.featured { border: 2px solid var(--claro-red); box-shadow: var(--shadow-md); }
+    .corp-card.red-solid { background: linear-gradient(160deg, #E23124 0%, #C41E13 100%); border-color: #C41E13; color: var(--white); }
+    .corp-card.dark-glass { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.14); color: var(--white); }
+    .card-ribbon { position: absolute; top: -11px; right: 18px; background: var(--claro-red); color: var(--white); font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 11px; border-radius: var(--radius-pill); }
+    .icon-badge { width: 44px; height: 44px; border-radius: 10px; background: var(--gray-100); color: var(--charcoal-900); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; position: relative; }
+    .icon-badge::after { content: ''; position: absolute; top: 6px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--claro-yellow); }
+    .red-solid .icon-badge { background: rgba(255,255,255,0.15); color: var(--white); }
+    .price-big { font-size: 1.85rem; font-weight: 800; color: var(--charcoal-950); letter-spacing: -0.02em; margin: 6px 0 4px; }
+    .price-big small { font-size: 0.8rem; font-weight: 600; color: var(--gray-500); }
+    .dark-glass .price-big { color: var(--white); }
+    .dark-glass .price-big small { color: #C5CBD4; }
+
+    .check-list { list-style: none; display: flex; flex-direction: column; gap: 9px; margin: 14px 0 20px; flex-grow: 1; }
+    .check-list li { display: flex; align-items: flex-start; gap: 8px; font-size: 0.85rem; color: var(--gray-700); }
+    .dark-glass .check-list li { color: #D8DCE3; }
+    .red-solid .check-list li { color: rgba(255,255,255,0.92); }
+    .check-dot { width: 17px; height: 17px; border-radius: 50%; background: var(--gray-100); color: var(--claro-red); font-weight: 800; font-size: 0.72rem; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
+
+    /* TABLAS CORPORATIVAS */
+    .table-wrapper { background: var(--white); border-radius: var(--radius-md); border: 1px solid var(--gray-200); overflow-x: auto; box-shadow: var(--shadow-sm); }
+    .comp-table { width: 100%; border-collapse: collapse; min-width: 720px; }
+    .comp-table th, .comp-table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--gray-200); font-size: 0.86rem; color: var(--charcoal-900); }
+    .comp-table thead th { background: var(--charcoal-900); color: var(--white); font-weight: 700; }
+    .comp-table thead th.highlight-col { background: var(--claro-red); }
+    .comp-table tbody tr:hover { background: var(--gray-50); }
+    .comp-table tbody tr.row-featured { background: #FFF7F6; }
+    .status-tag { display: inline-block; padding: 3px 10px; border-radius: var(--radius-pill); font-size: 0.73rem; font-weight: 700; }
+    .tag-ok { background: #E8F7EF; color: #157347; }
+    .tag-red { background: var(--claro-red-soft); color: var(--claro-red); }
+    .tag-amber { background: #FEF3C7; color: #92400E; }
+    .tag-neutral { background: var(--gray-150); color: var(--charcoal-800); }
+
+    /* BLOQUE VISUAL TIPO CLARO OFICIAL (TEXTO + FOTO) */
+    .split-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+    .feature-img-box { border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid var(--gray-200); }
+    .feature-img-box img { width: 100%; height: 320px; object-fit: cover; }
+
+    /* BANNERS Y ALERTAS DE POLÍTICA */
+    .policy-note { background: var(--white); border: 1px solid var(--gray-200); border-left: 4px solid var(--claro-yellow); border-radius: var(--radius-sm); padding: 16px 20px; font-size: 0.85rem; color: var(--gray-700); margin-top: 22px; }
+    .cta-banner { border-radius: var(--radius-lg); background: linear-gradient(95deg, #1E2329 0%, #2C343E 60%, #1C2026 100%); color: var(--white); padding: 28px 34px; display: flex; align-items: center; justify-content: space-between; gap: 22px; box-shadow: var(--shadow-md); }
+    .cta-banner h3 { font-size: 1.22rem; font-weight: 800; margin-bottom: 4px; }
+    .cta-banner p { font-size: 0.88rem; color: #D2D8E0; }
+
+    /* TABS INTERACTIVOS */
+    .tabs-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; background: var(--white); padding: 6px; border-radius: var(--radius-pill); max-width: 760px; margin: 0 auto 30px; border: 1px solid var(--gray-200); }
+    .tab-btn { border: none; background: transparent; padding: 10px 20px; border-radius: var(--radius-pill); font-size: 0.85rem; font-weight: 700; color: var(--gray-700); cursor: pointer; transition: var(--transition); }
+    .tab-btn.active { background: var(--charcoal-900); color: var(--white); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* FAQ */
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item { background: var(--gray-100); border: 1px solid var(--gray-200); border-radius: var(--radius-md); overflow: hidden; }
+    .faq-item.open { background: var(--white); box-shadow: var(--shadow-sm); }
+    .faq-question { width: 100%; padding: 17px 22px; background: none; border: none; text-align: left; font-size: 0.94rem; font-weight: 700; color: var(--charcoal-950); display: flex; align-items: center; justify-content: space-between; gap: 14px; cursor: pointer; }
+    .faq-icon { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--gray-300); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; transition: var(--transition); }
+    .faq-item.open .faq-icon { transform: rotate(180deg); border-color: var(--claro-red); color: var(--claro-red); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; padding: 0 22px; font-size: 0.88rem; color: var(--gray-600); }
+    .faq-item.open .faq-answer { max-height: 320px; padding-bottom: 18px; }
+
+    /* FOOTER + WHATSAPP */
+    .footer { background: #242629; color: #B8BDC6; padding: 54px 0 28px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr; gap: 26px; margin-bottom: 36px; }
+    .footer h4 { color: var(--white); font-size: 0.9rem; font-weight: 800; margin-bottom: 13px; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.82rem; }
+    .footer-links a:hover { color: var(--white); text-decoration: underline; }
+    .footer-wa-pill { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; padding: 10px 16px; border-radius: var(--radius-sm); background: var(--claro-green-dark); color: var(--white); font-size: 0.82rem; font-weight: 700; }
+    .footer-wa-pill:hover { background: #168A41; }
+    .footer-bottom { padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.76rem; color: #9399A3; }
+
+    .wa-concierge { position: fixed; right: 22px; bottom: 22px; z-index: 990; display: inline-flex; align-items: center; gap: 11px; padding: 10px 18px; border-radius: var(--radius-pill); background: var(--charcoal-950); border: 1px solid rgba(255,255,255,0.16); color: var(--white); box-shadow: var(--shadow-lg); transition: var(--transition); }
+    .wa-concierge:hover { transform: translateY(-2px); border-color: var(--claro-green-wa); }
+    .wa-circle { width: 36px; height: 36px; border-radius: 50%; background: var(--claro-green-wa); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .wa-text strong { display: block; font-size: 0.82rem; font-weight: 800; }
+    .wa-text span { font-size: 0.71rem; color: #86EFAC; }
+
+    .mobile-sticky-cta { display: none; position: fixed; bottom: 0; left: 0; width: 100%; z-index: 995; background: var(--claro-green-dark); box-shadow: 0 -4px 16px rgba(0,0,0,0.2); }
+    .mobile-sticky-cta a { display: flex; align-items: center; justify-content: center; gap: 9px; padding: 14px 16px; color: var(--white); font-weight: 800; font-size: 0.9rem; }
+
+    @media (max-width: 1080px) {
+      .nav-menu, .nav-actions { display: none; }
+      .mobile-toggle { display: inline-flex; }
+      .navbar.menu-open .nav-menu { display: flex; flex-direction: column; align-items: flex-start; position: absolute; top: 70px; left: 0; right: 0; height: auto; background: var(--white); padding: 16px 24px 22px; border-bottom: 1px solid var(--gray-200); box-shadow: var(--shadow-lg); }
+      .navbar.menu-open .nav-item { width: 100%; height: auto; }
+      .navbar.menu-open .nav-link, .navbar.menu-open .nav-link.active-tab { width: 100%; height: auto; border-radius: 6px; padding: 10px 14px; }
+      .hero-split, .split-feature { grid-template-columns: 1fr; }
+      .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .utility-badge { display: none; }
+      .callback-row { flex-direction: column; align-items: stretch; }
+      .grid-2, .grid-3, .grid-4, .form-row-2, .footer-grid { grid-template-columns: 1fr; }
+      .cta-banner { flex-direction: column; align-items: flex-start; padding: 22px; }
+      .wa-concierge { display: none; }
+      .mobile-sticky-cta { display: block; }
+      body { padding-bottom: 54px; }
+    }
+
+    .sec-badge { display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: var(--radius-pill); background: rgba(218,41,28,0.22); border: 1px solid rgba(218,41,28,0.5); color: #FCA5A5; font-size: 0.74rem; font-weight: 800; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <ul class="segment-links">
+        <li><a href="/internet-hogar/fibra-claro/">Claro Hogar</a></li>
+        <li><a href="/claro-medellin/">Claro Medellín</a></li>
+        <li><a href="/claro-empresas/" class="active-segment">Claro Empresas</a></li>
+        <li><a href="/pqr-claro/">PQR Claro</a></li>
+      </ul>
+      <div class="utility-right">
+        <span class="utility-badge"><span class="utility-dot"></span>Cobertura Nacional B2B · +100 Ciudades</span>
+        <a href="https://wa.me/573222101716?text=Hola%2C%20solicito%20asesor%C3%ADa%20comercial%20de%20Claro%20Empresas." target="_blank" rel="noopener noreferrer" class="utility-wa-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#1DA851" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/></svg>
+          WhatsApp B2B: +57 322 210 1716
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar" id="mainNavbar">
+    <div class="container navbar-inner">
+      <a href="/claro-empresas/" class="brand-logo" aria-label="Claro Empresas Colombia">
+        <img
+          src="../assets/Claro-Empresas.png"
+          alt="Claro Empresas Colombia"
+          class="brand-logo-img"
+          width="132"
+          height="42"
+          onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='/assets/Claro-Empresas.png';}else{this.style.display='none';document.getElementById('brandFallback').classList.add('visible');}"
+        />
+        <span class="brand-fallback" id="brandFallback">
+          <span class="brand-fallback-claro">Claro</span>
+          <span class="brand-fallback-sub">empresas</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navegación Claro Empresas">
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="/claro-empresas/" class="nav-link">Claro Empresas</a></li>
+          <li class="nav-item"><a href="/claro-empresas/internet-dedicado/" class="nav-link">Internet Dedicado</a></li>
+          <li class="nav-item"><a href="/claro-empresas/claro-cloud/" class="nav-link">Claro Cloud</a></li>
+          <li class="nav-item"><a href="/claro-empresas/ciberseguridad/" class="nav-link active-tab">Ciberseguridad</a></li>
+          <li class="nav-item"><a href="/claro-empresas/comunicaciones-unificadas/" class="nav-link">Colaboración y Voz</a></li>
+          <li class="nav-item"><a href="/claro-empresas/planes-moviles-empresas/" class="nav-link">Móvil Edge</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#cotizador" class="btn-pill-outline">Validar Cobertura</a>
+        <a href="https://wa.me/573222101716?text=Hola%2C%20solicito%20cotizaci%C3%B3n%20formal%20Claro%20Empresas." target="_blank" rel="noopener noreferrer" class="btn-pill-red">Cotizar ahora</a>
+      </div>
+
+      <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="Ruta de navegación">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="/">Inicio</a></li><li>›</li>
+        <li><a href="/claro-empresas/">Claro Empresas</a></li><li>›</li>
+        <li aria-current="page">Ciberseguridad SASE, SOC y Lookout</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO EXCLUSIVO CIBERSEGURIDAD -->
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80');" aria-hidden="true"></div>
+      <div class="page-hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-split">
+        <div>
+          <div class="sec-badge">Defensa Corporativa 360° · Claro &amp; Scitum</div>
+          <h1 class="hero-title">Ciberseguridad a la Medida: <span>Claro SASE, SOC 24/7</span> y Protección Móvil</h1>
+          <p class="hero-desc">
+            Reduce incidentes y brechas en redes, aplicaciones críticas, nube y dispositivos móviles con arquitectura Zero Trust (ZTNA/FWaaS), monitoreo SOC continuo, seguridad ofensiva/defensiva y Claro Lookout.
+          </p>
+
+          <form class="callback-box" id="pageCallbackForm" data-topic="Ciberseguridad Claro Empresas">
+            <div class="callback-hint"><svg width="14" height="14" viewBox="0 0 24 24" fill="#1DA851" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/></svg> Especialista en Ciberseguridad vía WhatsApp (+57 322 210 1716): te llamamos ahora</div>
+            <div class="callback-row">
+              <label for="cbPhone" class="sr-only">Número de contacto</label>
+              <input type="tel" id="cbPhone" class="callback-input" placeholder="Ingresa tu celular o fijo corporativo" required />
+              <button type="submit" class="btn-callback-white">Llámame ahora</button>
+            </div>
+            <label class="callback-consent">
+              <input type="checkbox" checked required />
+              <span>Abrirás nuestro chat oficial de WhatsApp (+57 322 210 1716) para diagnóstico rápido de ciberseguridad.</span>
+            </label>
+          </form>
+
+          <div class="hero-metrics">
+            <div class="metric-box"><strong>Zero Trust</strong><span>Claro SASE (FWaaS + ZTNA)</span></div>
+            <div class="metric-box"><strong>SOC 24/7</strong><span>Detección y respuesta rápida</span></div>
+            <div class="metric-box"><strong>Android / iOS</strong><span>Protección móvil Lookout</span></div>
+          </div>
+        </div>
+
+        <aside class="lead-card" id="cotizador">
+          <h2>Solicita Evaluación de Ciberseguridad</h2>
+          <p class="sub">Cuéntanos qué activos necesitas proteger y un consultor especializado te enviará propuesta a la medida.</p>
+          <form id="pageLeadForm" data-topic="Ciberseguridad Claro Empresas">
+            <div class="form-group">
+              <label class="form-label" for="fEmpresa">Razón Social / Empresa</label>
+              <input type="text" id="fEmpresa" class="form-control" placeholder="Ej. Clínica Central S.A.S." required />
+            </div>
+            <div class="form-row-2 form-group">
+              <div>
+                <label class="form-label" for="fDoc">Documento</label>
+                <select id="fDoc" class="form-control">
+                  <option value="NIT (800 / 900)">NIT Empresa (800/900)</option>
+                  <option value="Cédula + RUT Comercial">Cédula + RUT</option>
+                </select>
+              </div>
+              <div>
+                <label class="form-label" for="fCiudad">Ciudad</label>
+                <select id="fCiudad" class="form-control">
+                  <option value="Bogotá D.C.">Bogotá D.C.</option>
+                  <option value="Medellín">Medellín</option>
+                  <option value="Cali">Cali</option>
+                  <option value="Barranquilla">Barranquilla</option>
+                  <option value="Bucaramanga">Bucaramanga</option>
+                  <option value="Otra ciudad de Colombia">Otra ciudad</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fServicio">Solución de Ciberseguridad</label>
+              <select id="fServicio" class="form-control">
+                <option value="Claro SASE (Zero Trust ZTNA + Firewall como Servicio)">Claro SASE (Zero Trust ZTNA + FWaaS)</option>
+                <option value="Centro de Operaciones de Seguridad (SOC 24/7)">Centro de Operaciones de Seguridad (SOC 24/7)</option>
+                <option value="Seguridad en Aplicaciones y Desarrollos (Scitum / AVN)">Seguridad en Aplicaciones (Scitum / AVN)</option>
+                <option value="Seguridad Defensiva / Firewall Gestionado / Anti-DDoS">Firewall Gestionado / Anti-DDoS / Defensiva</option>
+                <option value="Protección de Marca Digital">Protección de Marca en Ciberespacio</option>
+                <option value="Seguridad Móvil Claro Lookout (Flota Celular)">Seguridad Móvil Claro Lookout</option>
+              </select>
+            </div>
+            <div class="form-row-2 form-group">
+              <div>
+                <label class="form-label" for="fExtra">Usuarios / Equipos</label>
+                <select id="fExtra" class="form-control">
+                  <option value="10 a 50 usuarios/equipos">10 a 50 usuarios/equipos</option>
+                  <option value="51 a 200 usuarios/equipos">51 a 200 usuarios/equipos</option>
+                  <option value="Más de 200 usuarios/equipos">Más de 200 usuarios</option>
+                </select>
+              </div>
+              <div>
+                <label class="form-label" for="fTel">Celular / WhatsApp</label>
+                <input type="tel" id="fTel" class="form-control" placeholder="Ej. 300 000 0000" required />
+              </div>
+            </div>
+            <button type="submit" class="btn-pill-red" style="width:100%;height:44px;">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg> Cotizar Ciberseguridad
+            </button>
+            <p class="form-legal">Atención confidencial B2B en WhatsApp +57 322 210 1716</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <div class="subnav-strip">
+      <div class="container subnav-links">
+        <a href="#claro-sase" class="subnav-pill">1. Claro SASE</a>
+        <a href="#soc" class="subnav-pill">2. SOC 24/7 y Defensiva</a>
+        <a href="#aplicaciones" class="subnav-pill">3. Seguridad en Aplicaciones (Scitum)</a>
+        <a href="#proteccion-marca" class="subnav-pill">4. Protección de Marca</a>
+        <a href="#lookout" class="subnav-pill">5. Seguridad Móvil Lookout</a>
+      </div>
+    </div>
+
+    <!-- 1. CLARO SASE -->
+    <section class="section" id="claro-sase">
+      <div class="container">
+        <div class="split-feature">
+          <div>
+            <span class="section-kicker">Arquitectura Zero Trust</span>
+            <h2 class="section-title" style="text-align:left;">La arquitectura Claro SASE (Secure Access Service Edge)</h2>
+            <p style="font-size:0.93rem;color:var(--gray-700);margin-bottom:14px;">
+              Una solución avanzada de seguridad en la nube diseñada para proteger el acceso de usuarios a aplicaciones y datos desde cualquier ubicación, <strong>sin depender de VPN tradicionales</strong>.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span><span>Integra <strong>Firewall como Servicio (FWaaS)</strong> y <strong>ZTNA</strong> empresarial unificado</span></li>
+              <li><span class="check-dot">✓</span><span>Acceso seguro a aplicaciones cloud y SaaS con visibilidad y control continuo</span></li>
+              <li><span class="check-dot">✓</span><span>Mejora la experiencia de usuarios híbridos/remotos y reduce riesgos de brechas</span></li>
+            </ul>
+            <button type="button" class="btn-pill-red" onclick="preselectService('Claro SASE (Zero Trust ZTNA + Firewall como Servicio)')">Cotizar Claro SASE</button>
+          </div>
+          <div class="feature-img-box">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80" alt="Arquitectura Claro SASE Zero Trust para empresas" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SOC + DEFENSIVA + OFENSIVA + PROTECCIÓN DE MARCA -->
+    <section class="section section-dark" id="soc">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" style="color:var(--claro-yellow);">Ecosistema de Defensa Corporativa</span>
+          <h2 class="section-title">Soluciones de Ciberseguridad Gestionada</h2>
+          <p class="section-subtitle">Monitoreo continuo, prevención de ataques dirigidos y respuesta inmediata ante amenazas conocidas y desconocidas.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="corp-card dark-glass">
+            <span class="section-kicker" style="color:var(--claro-yellow);">Monitoreo 24×7</span>
+            <h3 style="font-size:1.08rem;font-weight:800;margin-bottom:8px;">Centro de Operaciones SOC</h3>
+            <p style="font-size:0.84rem;color:#D8DCE3;flex-grow:1;margin-bottom:16px;">Supervisa, correlaciona y toma acciones rápidas sobre eventos de seguridad para proteger la información crítica de tu empresa.</p>
+            <button type="button" class="btn-pill-red" onclick="preselectService('Centro de Operaciones de Seguridad (SOC 24/7)')">Cotizar SOC</button>
+          </article>
+
+          <article class="corp-card dark-glass">
+            <span class="section-kicker" style="color:var(--claro-yellow);">Perímetro y Red</span>
+            <h3 style="font-size:1.08rem;font-weight:800;margin-bottom:8px;">Seguridad Defensiva</h3>
+            <p style="font-size:0.84rem;color:#D8DCE3;flex-grow:1;margin-bottom:16px;">Firewalls gestionados, mitigación Anti-DDoS volumétrica y detección basada en machine learning e indicadores de compromiso.</p>
+            <button type="button" class="btn-pill-white" onclick="preselectService('Seguridad Defensiva / Firewall Gestionado / Anti-DDoS')">Cotizar Defensiva</button>
+          </article>
+
+          <article class="corp-card dark-glass" id="aplicaciones">
+            <span class="section-kicker" style="color:var(--claro-yellow);">Claro &amp; Scitum</span>
+            <h3 style="font-size:1.08rem;font-weight:800;margin-bottom:8px;">Seguridad en Aplicaciones</h3>
+            <p style="font-size:0.84rem;color:#D8DCE3;flex-grow:1;margin-bottom:16px;">Aseguramiento durante todo el ciclo de vida del software, pruebas de vulnerabilidades (AVN) y mitigación temprana de riesgos.</p>
+            <button type="button" class="btn-pill-white" onclick="preselectService('Seguridad en Aplicaciones y Desarrollos (Scitum / AVN)')">Cotizar Aplicaciones</button>
+          </article>
+
+          <article class="corp-card dark-glass" id="proteccion-marca">
+            <span class="section-kicker" style="color:var(--claro-yellow);">Identidad Digital</span>
+            <h3 style="font-size:1.08rem;font-weight:800;margin-bottom:8px;">Protección de Marca</h3>
+            <p style="font-size:0.84rem;color:#D8DCE3;flex-grow:1;margin-bottom:16px;">Diseñada para que tu organización identifique y contenga suplantaciones, sitios falsos y fugas de huella digital en el ciberespacio.</p>
+            <button type="button" class="btn-pill-white" onclick="preselectService('Protección de Marca Digital')">Cotizar Marca</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SEGURIDAD MÓVIL CLARO LOOKOUT -->
+    <section class="section" id="lookout">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <span class="section-kicker" style="color:var(--claro-yellow);">Segmento Negocios · Android, iOS y Chrome OS</span>
+            <h3>Seguridad Móvil Claro Lookout para tu Flota Corporativa</h3>
+            <p>Protección <strong>antiphishing, smishing y filtrado de contenido web</strong> directamente en los celulares empresariales de tus colaboradores. Disponible como complemento en los planes <a href="/claro-empresas/planes-moviles-empresas/" style="color:#FDE047;text-decoration:underline;font-weight:700;">Edge Neg y Edge Escudo</a>.</p>
+          </div>
+          <a href="/claro-empresas/planes-moviles-empresas/#lookout" class="btn-pill-red">Ver Planes con Lookout →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-gray" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Preguntas Frecuentes</span>
+          <h2 class="section-title">Preguntas Frecuentes sobre Ciberseguridad Claro</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-question" aria-expanded="true"><span>¿Qué es la arquitectura Claro SASE (Secure Access Service Edge)?</span><span class="faq-icon">▾</span></button>
+            <div class="faq-answer">Es una plataforma de seguridad en la nube que integra Firewall como Servicio (FWaaS) y acceso Zero Trust (ZTNA) para proteger usuarios, aplicaciones y datos desde cualquier ubicación sin depender de VPN tradicionales.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false"><span>¿Qué cubre el Centro de Operaciones de Seguridad (SOC) de Claro?</span><span class="faq-icon">▾</span></button>
+            <div class="faq-answer">El SOC monitorea eventos de seguridad 24/7, correlaciona amenazas con técnicas avanzadas de análisis y ejecuta acciones de respuesta rápida ante incidentes para reducir el tiempo de exposición.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false"><span>¿Qué protege Seguridad Móvil Claro Lookout en los celulares corporativos?</span><span class="faq-icon">▾</span></button>
+            <div class="faq-answer">Claro Lookout protege dispositivos empresariales con sistemas operativos Android, iOS y Chrome OS contra phishing, smishing (mensajes fraudulentos) y sitios maliciosos mediante filtrado de contenido web.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex;align-items:baseline;gap:5px;margin-bottom:12px;">
+            <span style="font-size:1.45rem;font-weight:800;color:#FFFFFF;letter-spacing:-0.03em;">Claro</span>
+            <span style="font-size:0.95rem;font-weight:700;color:#DA291C;">empresas</span>
+          </div>
+          <p style="font-size:0.83rem;line-height:1.65;">
+            Canal comercial digital FibraHogar especializado en conectividad corporativa, fibra óptica empresarial, Claro Cloud, ciberseguridad y flotas móviles Edge en Colombia.
+          </p>
+          <a href="https://wa.me/573222101716?text=Hola%2C%20solicito%20asesor%C3%ADa%20comercial%20de%20Claro%20Empresas." target="_blank" rel="noopener noreferrer" class="footer-wa-pill">
+            WhatsApp B2B: +57 322 210 1716
+          </a>
+        </div>
+
+        <div>
+          <h4>Conectividad</h4>
+          <ul class="footer-links">
+            <li><a href="/claro-empresas/internet-dedicado/">Internet Dedicado 1:1</a></li>
+            <li><a href="/claro-empresas/internet-dedicado/#internet-empresarial">Internet Empresarial + Mikrotik</a></li>
+            <li><a href="/claro-empresas/internet-dedicado/#fibra-pymes">Fibra Óptica Pymes FTTX</a></li>
+            <li><a href="/claro-empresas/internet-dedicado/#lan-wlan">LAN / WLAN Administrada</a></li>
+            <li><a href="/claro-empresas/internet-dedicado/#plan-desmonte">Plan Desmonte (Migración)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Claro Cloud &amp; Seguridad</h4>
+          <ul class="footer-links">
+            <li><a href="/claro-empresas/claro-cloud/">Claro Cloud Empresarial</a></li>
+            <li><a href="/claro-empresas/claro-cloud/#datacenter">Data Center Triara Tier III</a></li>
+            <li><a href="/claro-empresas/claro-cloud/#aws-azure">AWS y Microsoft Azure</a></li>
+            <li><a href="/claro-empresas/claro-cloud/#backup">Claro Backup (Acronis/Commvault)</a></li>
+            <li><a href="/claro-empresas/ciberseguridad/">Ciberseguridad SASE y SOC</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Colaboración y Sectores</h4>
+          <ul class="footer-links">
+            <li><a href="/claro-empresas/comunicaciones-unificadas/">Comunicaciones Unificadas</a></li>
+            <li><a href="/claro-empresas/comunicaciones-unificadas/#claro-cx">Claro CX y Salas Inteligentes</a></li>
+            <li><a href="/claro-empresas/comunicaciones-unificadas/#voz-sip">Soluciones de Voz y SIP</a></li>
+            <li><a href="/claro-empresas/comunicaciones-unificadas/#equipos-tv">Equipos DaaS y TV Multipunto</a></li>
+            <li><a href="/claro-empresas/comunicaciones-unificadas/#sectores">Sectores: Financiero, Industria, Retail y Salud</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Móvil y Otros Enlaces</h4>
+          <ul class="footer-links">
+            <li><a href="/claro-empresas/planes-moviles-empresas/">Planes Móviles Edge Neg</a></li>
+            <li><a href="/claro-empresas/planes-moviles-empresas/#edge-escudo">Edge Escudo + 20% DTO</a></li>
+            <li><a href="/claro-empresas/planes-moviles-empresas/#lookout">Seguridad Móvil Lookout</a></li>
+            <li><a href="/claro-empresas/">Inicio Claro Empresas</a></li>
+            <li><a href="/internet-hogar/fibra-claro/">Claro Hogar 900 MB</a></li>
+            <li><a href="/claro-medellin/">Claro Medellín</a></li>
+            <li><a href="/pqr-claro/">Radicar PQR Claro</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026–2027 FibraHogar Colombia — Portafolio Comercial Claro Empresas. Tarifas referenciales sujetas a cobertura On-Net (FTTH-POSITIVA), validación crediticia y políticas vigentes.</span>
+        <span>WhatsApp Comercial: +57 322 210 1716 · Cobertura Nacional</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573222101716?text=Hola%2C%20necesito%20asesor%C3%ADa%20comercial%20de%20Claro%20Empresas." target="_blank" rel="noopener noreferrer" class="wa-concierge" aria-label="Contactar Claro Empresas por WhatsApp">
+    <div class="wa-circle"><svg width="17" height="17" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg></div>
+    <div class="wa-text">
+      <strong>Asesoría Claro Empresas</strong>
+      <span>WhatsApp +57 322 210 1716</span>
+    </div>
+  </a>
+
+  <div class="mobile-sticky-cta">
+    <a href="https://wa.me/573222101716?text=Hola%2C%20solicito%20cotizaci%C3%B3n%20de%20Claro%20Empresas." target="_blank" rel="noopener noreferrer">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+      <span>Cotizar Claro Empresas por WhatsApp</span>
+    </a>
+  </div>
+  <script>
+    const WHATSAPP_B2B = '573222101716';
+    function abrirWhatsApp(msg) {
+      const url = `https://wa.me/${WHATSAPP_B2B}?text=${encodeURIComponent(msg)}`;
+      const w = window.open(url, '_blank', 'noopener');
+      if (!w) window.location.href = url;
+    }
+    document.addEventListener('DOMContentLoaded', () => {
+      const navbar = document.getElementById('mainNavbar');
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      if (mobileBtn && navbar) {
+        mobileBtn.addEventListener('click', () => {
+          const open = navbar.classList.toggle('menu-open');
+          mobileBtn.setAttribute('aria-expanded', String(open));
+        });
+        navbar.querySelectorAll('.nav-menu a').forEach(a => a.addEventListener('click', () => {
+          navbar.classList.remove('menu-open');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        }));
+      }
+      document.querySelectorAll('.faq-item').forEach(item => {
+        const btn = item.querySelector('.faq-question');
+        if (!btn) return;
+        btn.addEventListener('click', () => {
+          const wasOpen = item.classList.contains('open');
+          document.querySelectorAll('.faq-item').forEach(i => {
+            i.classList.remove('open');
+            const q = i.querySelector('.faq-question');
+            if (q) q.setAttribute('aria-expanded', 'false');
+          });
+          if (!wasOpen) {
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+      const cbForm = document.getElementById('pageCallbackForm');
+      if (cbForm) {
+        cbForm.addEventListener('submit', e => {
+          e.preventDefault();
+          const phone = document.getElementById('cbPhone').value.trim();
+          const topic = cbForm.dataset.topic || 'Claro Empresas';
+          abrirWhatsApp(`Hola, solicito que me llamen ahora sobre *${topic}*.
+• *Mi teléfono:* ${phone}
+• *Página:* ${window.location.pathname}`);
+        });
+      }
+      const leadForm = document.getElementById('pageLeadForm');
+      if (leadForm) {
+        leadForm.addEventListener('submit', e => {
+          e.preventDefault();
+          const emp = document.getElementById('fEmpresa').value.trim();
+          const doc = document.getElementById('fDoc').value;
+          const ciudad = document.getElementById('fCiudad').value;
+          const dir = document.getElementById('fDireccion') ? document.getElementById('fDireccion').value.trim() : '';
+          const srv = document.getElementById('fServicio').value;
+          const extra = document.getElementById('fExtra') ? document.getElementById('fExtra').value : '';
+          const tel = document.getElementById('fTel').value.trim();
+          const topic = leadForm.dataset.topic || 'Claro Empresas';
+          let msg = `Hola, solicito cotización formal *${topic}*:
+` +
+                    `• *Empresa:* ${emp}
+` +
+                    `• *Documento:* ${doc}
+` +
+                    `• *Ciudad:* ${ciudad}
+`;
+          if (dir) msg += `• *Dirección (Validar FTTH/On-Net):* ${dir}
+`;
+          msg += `• *Solución:* ${srv}
+`;
+          if (extra) msg += `• *Detalle:* ${extra}
+`;
+          msg += `• *Celular:* ${tel}`;
+          abrirWhatsApp(msg);
+        });
+      }
+    });
+    function preselectService(val) {
+      const sel = document.getElementById('fServicio');
+      const box = document.getElementById('cotizador');
+      if (sel) {
+        const exists = Array.from(sel.options).some(o => o.value === val);
+        if (!exists) sel.add(new Option(val, val, true, true));
+        sel.value = val;
+      }
+      if (box) {
+        box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const inp = document.getElementById('fEmpresa');
+        if (inp) setTimeout(() => inp.focus(), 420);
+      }
+    }
+  </script>
+</body>
+</html>
