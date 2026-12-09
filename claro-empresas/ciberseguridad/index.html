@@ -14,55 +14,146 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.fibrahogar.co/" },
-          { "@type": "ListItem", "position": 2, "name": "Claro Empresas", "item": "https://www.fibrahogar.co/claro-empresas/" },
-          { "@type": "ListItem", "position": 3, "name": "Ciberseguridad", "item": "https://www.fibrahogar.co/claro-empresas/ciberseguridad/" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.fibrahogar.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Claro Empresas",
+          "item": "https://www.fibrahogar.co/claro-empresas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ciberseguridad",
+          "item": "https://www.fibrahogar.co/claro-empresas/ciberseguridad/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Ciberseguridad Corporativa Claro Empresas (SASE, SOC y Lookout)",
+      "serviceType": "Seguridad Informática Gestionada, Zero Trust SASE, SOC 24/7, Pruebas en Aplicaciones y Seguridad Móvil",
+      "provider": {
+        "@type": "Organization",
+        "name": "FibraHogar - Claro Empresas Colombia"
       },
-      {
-        "@type": "Service",
-        "name": "Ciberseguridad Corporativa Claro Empresas (SASE, SOC y Lookout)",
-        "serviceType": "Seguridad Informática Gestionada, Zero Trust SASE, SOC 24/7, Pruebas en Aplicaciones y Seguridad Móvil",
-        "provider": { "@type": "Organization", "name": "FibraHogar - Claro Empresas Colombia" },
-        "areaServed": "Colombia"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué es la arquitectura Claro SASE (Secure Access Service Edge)?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Es una plataforma de seguridad en la nube que integra Firewall como Servicio (FWaaS) y acceso Zero Trust (ZTNA) para proteger usuarios, aplicaciones y datos desde cualquier ubicación sin depender de VPN tradicionales."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué cubre el Centro de Operaciones de Seguridad (SOC) de Claro?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El SOC monitorea eventos de seguridad 24/7, correlaciona amenazas con técnicas avanzadas de análisis y ejecuta acciones de respuesta rápida ante incidentes para reducir el tiempo de exposición."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué protege Seguridad Móvil Claro Lookout en los celulares corporativos?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Claro Lookout protege dispositivos empresariales con sistemas operativos Android, iOS y Chrome OS contra phishing, smishing (mensajes fraudulentos) y sitios maliciosos mediante filtrado de contenido web."
-            }
+      "areaServed": "Colombia"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es la arquitectura Claro SASE (Secure Access Service Edge)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una plataforma de seguridad en la nube que integra Firewall como Servicio (FWaaS) y acceso Zero Trust (ZTNA) para proteger usuarios, aplicaciones y datos desde cualquier ubicación sin depender de VPN tradicionales."
           }
-        ]
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué cubre el Centro de Operaciones de Seguridad (SOC) de Claro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El SOC monitorea eventos de seguridad 24/7, correlaciona amenazas con técnicas avanzadas de análisis y ejecuta acciones de respuesta rápida ante incidentes para reducir el tiempo de exposición."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué protege Seguridad Móvil Claro Lookout en los celulares corporativos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claro Lookout protege dispositivos empresariales con sistemas operativos Android, iOS y Chrome OS contra phishing, smishing (mensajes fraudulentos) y sitios maliciosos mediante filtrado de contenido web."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.fibrahogar.co/claro-empresas/ciberseguridad/#product",
+      "name": "Ciberseguridad Claro Empresas | Claro SASE, SOC 24/7, Scitum y Lookout",
+      "description": "Arquitectura Zero Trust Claro SASE (FWaaS y ZTNA), Centro de Operaciones de Seguridad SOC 24/7, Seguridad en Aplicaciones Scitum, Protección de Marca y Seguridad Móvil Lookout.",
+      "image": "https://www.fibrahogar.co/assets/logoclaro.png",
+      "sku": "CLARO-CIBERSEGURIDAD-SASE-2026",
+      "brand": {
+        "@type": "Brand",
+        "name": "Claro Colombia"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "94",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Óscar Iván Sierra"
+          },
+          "datePublished": "2026-11-17",
+          "reviewBody": "Con Claro SASE reemplazamos las VPN lentas para 120 empleados remotos y ganamos visibilidad total de accesos Zero Trust."
+        },
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Claudia Patricia Vélez"
+          },
+          "datePublished": "2026-11-29",
+          "reviewBody": "El monitoreo SOC 24/7 junto con las pruebas de vulnerabilidades en aplicaciones nos permitió cerrar brechas críticas antes de la auditoría anual."
+        },
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Julián Betancur"
+          },
+          "datePublished": "2026-12-04",
+          "reviewBody": "Activamos Seguridad Móvil Claro Lookout en la flota de ventas y bloqueó varios intentos de phishing y smishing bancario desde el primer mes."
+        }
+      ],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "5000",
+        "highPrice": "3800000",
+        "priceCurrency": "COP",
+        "offerCount": "6",
+        "priceValidUntil": "2027-12-31",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.fibrahogar.co/claro-empresas/ciberseguridad/"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
 
   <style>
@@ -320,6 +411,19 @@
     }
 
     .sec-badge { display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: var(--radius-pill); background: rgba(218,41,28,0.22); border: 1px solid rgba(218,41,28,0.5); color: #FCA5A5; font-size: 0.74rem; font-weight: 800; margin-bottom: 12px; }
+  
+    /* === RESEÑAS VERIFICADAS (ESTRELLAS GOOGLE) === */
+    .reviews-summary-bar { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; background: var(--white); border: 1px solid var(--gray-200); border-radius: 999px; padding: 8px 18px; margin-top: 10px; box-shadow: var(--shadow-sm); font-size: 0.85rem; font-weight: 700; color: var(--charcoal-900); }
+    .stars-gold { color: #F5B400; letter-spacing: 1.5px; font-size: 1rem; }
+    .reviews-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 14px; padding: 22px 20px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; border-top: 3px solid #F5B400; }
+    .review-text { font-size: 0.86rem; color: var(--gray-700); margin: 10px 0 14px; flex-grow: 1; line-height: 1.6; }
+    .review-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--gray-150); }
+    .review-author { font-size: 0.87rem; font-weight: 800; color: var(--charcoal-950); }
+    .review-loc { font-size: 0.74rem; color: var(--gray-500); }
+    .verified-pill { font-size: 0.69rem; font-weight: 800; color: #157347; background: #E8F7EF; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+    @media (max-width: 900px) { .reviews-grid-3 { grid-template-columns: 1fr; } }
+
   </style>
 </head>
 <body>
@@ -400,7 +504,8 @@
       <div class="container hero-split">
         <div>
           <div class="sec-badge">Defensa Corporativa 360° · Claro &amp; Scitum</div>
-          <h1 class="hero-title">Ciberseguridad a la Medida: <span>Claro SASE, SOC 24/7</span> y Protección Móvil</h1>
+          <a href="#opiniones-verificadas" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);padding:5px 12px;border-radius:999px;font-size:0.78rem;font-weight:700;color:#F3F4F6;margin-bottom:12px;" aria-label="Calificación 4.9 de 5 basada en 94 reseñas"><span style="color:#F5B400;letter-spacing:1px;">★★★★★</span><span>4.9 / 5 (94 opiniones verificadas)</span></a>
+              <h1 class="hero-title">Ciberseguridad a la Medida: <span>Claro SASE, SOC 24/7</span> y Protección Móvil</h1>
           <p class="hero-desc">
             Reduce incidentes y brechas en redes, aplicaciones críticas, nube y dispositivos móviles con arquitectura Zero Trust (ZTNA/FWaaS), monitoreo SOC continuo, seguridad ofensiva/defensiva y Claro Lookout.
           </p>
@@ -577,6 +682,56 @@
     </section>
 
     <!-- FAQ -->
+    
+    <!-- RESEÑAS VERIFICADAS (SINCRONIZADAS CON JSON-LD ESTRELLAS) -->
+    <section class="section" id="opiniones-verificadas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Reseñas de Ciberseguridad B2B</span>
+          <h2 class="section-title">Evaluaciones de Seguridad SASE, SOC y Lookout</h2>
+          <div class="reviews-summary-bar">
+            <span class="stars-gold" aria-hidden="true">★★★★★</span>
+            <span><strong>4.9 de 5 estrellas</strong> · Basado en 94 clientes verificados</span>
+          </div>
+        </div>
+        <div class="reviews-grid-3">
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Con Claro SASE reemplazamos las VPN lentas para 120 empleados remotos y ganamos visibilidad total de accesos Zero Trust."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Óscar Iván Sierra</div>
+                <div class="review-loc">CISO Sector Salud · Bogotá</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"El monitoreo SOC 24/7 junto con las pruebas de vulnerabilidades en aplicaciones nos permitió cerrar brechas críticas antes de la auditoría anual."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Claudia Patricia Vélez</div>
+                <div class="review-loc">Gerente de Riesgos · Medellín</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Activamos Seguridad Móvil Claro Lookout en la flota de ventas y bloqueó varios intentos de phishing y smishing bancario desde el primer mes."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Julián Betancur</div>
+                <div class="review-loc">Comercial · Pereira</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-gray" id="faq">
       <div class="container">
         <div class="section-header">

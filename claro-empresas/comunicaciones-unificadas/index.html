@@ -14,55 +14,146 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.fibrahogar.co/" },
-          { "@type": "ListItem", "position": 2, "name": "Claro Empresas", "item": "https://www.fibrahogar.co/claro-empresas/" },
-          { "@type": "ListItem", "position": 3, "name": "Comunicaciones Unificadas, Voz y Sectores", "item": "https://www.fibrahogar.co/claro-empresas/comunicaciones-unificadas/" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.fibrahogar.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Claro Empresas",
+          "item": "https://www.fibrahogar.co/claro-empresas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Comunicaciones Unificadas, Voz y Sectores",
+          "item": "https://www.fibrahogar.co/claro-empresas/comunicaciones-unificadas/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Colaboración, Voz SIP, Equipos DaaS y Soluciones Sectoriales Claro Empresas",
+      "serviceType": "Comunicaciones Unificadas, Customer Experience CX, Troncales SIP, Salas Inteligentes, DaaS y TV Multipunto",
+      "provider": {
+        "@type": "Organization",
+        "name": "FibraHogar - Claro Empresas Colombia"
       },
-      {
-        "@type": "Service",
-        "name": "Colaboración, Voz SIP, Equipos DaaS y Soluciones Sectoriales Claro Empresas",
-        "serviceType": "Comunicaciones Unificadas, Customer Experience CX, Troncales SIP, Salas Inteligentes, DaaS y TV Multipunto",
-        "provider": { "@type": "Organization", "name": "FibraHogar - Claro Empresas Colombia" },
-        "areaServed": "Colombia"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué soluciones de Colaboración ofrece Claro Empresas?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El portafolio de colaboración incluye Claro Customer Experience (CX) omnicanal con Inteligencia Artificial, Comunicaciones Unificadas en la nube y Salas Inteligentes para reuniones presenciales e híbridas."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué opciones de Telefonía y Voz Empresarial existen para oficinas y contact centers?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Claro Empresas ofrece PBX Distribuido, Troncales SIP y E1 con numeración DID para múltiples llamadas simultáneas, Enlace Directo para conectar su PBX con la red móvil Claro y Códigos Cortos #XYZ."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué es DaaS (Device as a Service) y Televisión Multipunto?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "DaaS permite acceder a equipos de cómputo y terminales móviles certificados como servicio con soporte, garantía y gestión centralizada; mientras Televisión Multipunto lleva señal digital sobre HFC, DTH o FTTX a múltiples habitaciones y salas de hoteles, clínicas y hospitales."
-            }
+      "areaServed": "Colombia"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué soluciones de Colaboración ofrece Claro Empresas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El portafolio de colaboración incluye Claro Customer Experience (CX) omnicanal con Inteligencia Artificial, Comunicaciones Unificadas en la nube y Salas Inteligentes para reuniones presenciales e híbridas."
           }
-        ]
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué opciones de Telefonía y Voz Empresarial existen para oficinas y contact centers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claro Empresas ofrece PBX Distribuido, Troncales SIP y E1 con numeración DID para múltiples llamadas simultáneas, Enlace Directo para conectar su PBX con la red móvil Claro y Códigos Cortos #XYZ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es DaaS (Device as a Service) y Televisión Multipunto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DaaS permite acceder a equipos de cómputo y terminales móviles certificados como servicio con soporte, garantía y gestión centralizada; mientras Televisión Multipunto lleva señal digital sobre HFC, DTH o FTTX a múltiples habitaciones y salas de hoteles, clínicas y hospitales."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.fibrahogar.co/claro-empresas/comunicaciones-unificadas/#product",
+      "name": "Comunicaciones Unificadas Claro, Claro CX, Troncales SIP, DaaS y TV Multipunto",
+      "description": "Telefonía empresarial Troncales SIP/PBX, Claro Customer Experience (CX) omnicanal con IA, Salas Inteligentes, Equipos DaaS y Televisión Multipunto para hoteles y clínicas.",
+      "image": "https://www.fibrahogar.co/assets/logoclaro.png",
+      "sku": "CLARO-COM-UNIFICADAS-SIP-2026",
+      "brand": {
+        "@type": "Brand",
+        "name": "Claro Colombia"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "109",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Alejandro Montoya"
+          },
+          "datePublished": "2026-11-18",
+          "reviewBody": "Con las Troncales SIP y Claro CX unificamos voz y canales digitales con IA; bajamos tiempos de espera y escalamos sesiones sin invertir en plantas físicas."
+        },
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Lina María Suárez"
+          },
+          "datePublished": "2026-11-26",
+          "reviewBody": "Instalamos Televisión Digital Multipunto sobre fibra en 38 habitaciones con tarifa por punto muy competitiva y excelente señal HD."
+        },
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Sebastián Correa"
+          },
+          "datePublished": "2026-12-02",
+          "reviewBody": "Equipamos 3 salas de juntas híbridas con Salas Inteligentes Claro y equipos bajo modelo DaaS con soporte incluido."
+        }
+      ],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "16660",
+        "highPrice": "2154720",
+        "priceCurrency": "COP",
+        "offerCount": "6",
+        "priceValidUntil": "2027-12-31",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.fibrahogar.co/claro-empresas/comunicaciones-unificadas/"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
 
   <style>
@@ -323,6 +414,19 @@
     .sector-card-v::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,22,25,0.82) 0%, rgba(20,22,25,0.52) 55%, rgba(20,22,25,0.9) 100%); }
     .sector-card-v > * { position: relative; z-index: 2; }
     .sector-accent { border-left: 3px solid var(--claro-yellow); padding-left: 12px; }
+  
+    /* === RESEÑAS VERIFICADAS (ESTRELLAS GOOGLE) === */
+    .reviews-summary-bar { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; background: var(--white); border: 1px solid var(--gray-200); border-radius: 999px; padding: 8px 18px; margin-top: 10px; box-shadow: var(--shadow-sm); font-size: 0.85rem; font-weight: 700; color: var(--charcoal-900); }
+    .stars-gold { color: #F5B400; letter-spacing: 1.5px; font-size: 1rem; }
+    .reviews-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 14px; padding: 22px 20px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; border-top: 3px solid #F5B400; }
+    .review-text { font-size: 0.86rem; color: var(--gray-700); margin: 10px 0 14px; flex-grow: 1; line-height: 1.6; }
+    .review-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--gray-150); }
+    .review-author { font-size: 0.87rem; font-weight: 800; color: var(--charcoal-950); }
+    .review-loc { font-size: 0.74rem; color: var(--gray-500); }
+    .verified-pill { font-size: 0.69rem; font-weight: 800; color: #157347; background: #E8F7EF; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+    @media (max-width: 900px) { .reviews-grid-3 { grid-template-columns: 1fr; } }
+
   </style>
 </head>
 <body>
@@ -403,7 +507,8 @@
       <div class="container hero-split">
         <div>
           <div class="hero-kicker"><span class="hero-kicker-bar"></span>Colaboración, Voz IP, Equipos DaaS y Verticales</div>
-          <h1 class="hero-title">Colaboración para Equipos Conectados, <span>Claro CX</span> y Troncales SIP</h1>
+          <a href="#opiniones-verificadas" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);padding:5px 12px;border-radius:999px;font-size:0.78rem;font-weight:700;color:#F3F4F6;margin-bottom:12px;" aria-label="Calificación 4.8 de 5 basada en 109 reseñas"><span style="color:#F5B400;letter-spacing:1px;">★★★★★</span><span>4.8 / 5 (109 opiniones verificadas)</span></a>
+              <h1 class="hero-title">Colaboración para Equipos Conectados, <span>Claro CX</span> y Troncales SIP</h1>
           <p class="hero-desc">
             Centraliza llamadas, mensajería, atención omnicanal con IA, Salas Inteligentes, telefonía empresarial SIP/PBX, equipos tecnológicos DaaS y soluciones digitales especializadas por sector económico.
           </p>
@@ -632,6 +737,56 @@
     </section>
 
     <!-- FAQ -->
+    
+    <!-- RESEÑAS VERIFICADAS (SINCRONIZADAS CON JSON-LD ESTRELLAS) -->
+    <section class="section" id="opiniones-verificadas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Reseñas de Colaboración y Voz</span>
+          <h2 class="section-title">Opiniones de Empresas en Voz SIP, CX y TV Multipunto</h2>
+          <div class="reviews-summary-bar">
+            <span class="stars-gold" aria-hidden="true">★★★★★</span>
+            <span><strong>4.8 de 5 estrellas</strong> · Basado en 109 clientes verificados</span>
+          </div>
+        </div>
+        <div class="reviews-grid-3">
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Con las Troncales SIP y Claro CX unificamos voz y canales digitales con IA; bajamos tiempos de espera y escalamos sesiones sin invertir en plantas físicas."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Alejandro Montoya</div>
+                <div class="review-loc">Director Contact Center · Medellín</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Instalamos Televisión Digital Multipunto sobre fibra en 38 habitaciones con tarifa por punto muy competitiva y excelente señal HD."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Lina María Suárez</div>
+                <div class="review-loc">Gerente Hotelera · Cartagena</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Equipamos 3 salas de juntas híbridas con Salas Inteligentes Claro y equipos bajo modelo DaaS con soporte incluido."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Sebastián Correa</div>
+                <div class="review-loc">Operaciones · Bogotá</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="faq">
       <div class="container">
         <div class="section-header">

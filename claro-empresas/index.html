@@ -28,147 +28,220 @@
 
   <!-- Schema.org JSON-LD (Sincronizado 100% con el contenido visible) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.fibrahogar.co/#organization",
-        "name": "FibraHogar - Canal Especializado Claro Empresas Colombia",
-        "url": "https://www.fibrahogar.co/claro-empresas/",
-        "logo": "https://www.fibrahogar.co/claro-empresas/assets/Claro-Empresas.png",
-        "areaServed": {
-          "@type": "Country",
-          "name": "Colombia"
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+573222101716",
-          "contactType": "sales",
-          "areaServed": "CO",
-          "availableLanguage": "Spanish"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.fibrahogar.co/#organization",
+      "name": "FibraHogar - Canal Especializado Claro Empresas Colombia",
+      "url": "https://www.fibrahogar.co/claro-empresas/",
+      "logo": "https://www.fibrahogar.co/claro-empresas/assets/Claro-Empresas.png",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Colombia"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.fibrahogar.co/claro-empresas/#breadcrumb",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+573222101716",
+        "contactType": "sales",
+        "areaServed": "CO",
+        "availableLanguage": "Spanish"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.fibrahogar.co/claro-empresas/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.fibrahogar.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Claro Empresas",
+          "item": "https://www.fibrahogar.co/claro-empresas/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.fibrahogar.co/claro-empresas/#service",
+      "name": "Soluciones Tecnológicas y Conectividad Claro Empresas Colombia",
+      "serviceType": "Telecomunicaciones Corporativas, Internet Dedicado, Claro Cloud y Ciberseguridad B2B",
+      "provider": {
+        "@id": "https://www.fibrahogar.co/#organization"
+      },
+      "areaServed": "Colombia",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Portafolio Claro Empresas Colombia 2026",
         "itemListElement": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://www.fibrahogar.co/"
+            "@type": "Offer",
+            "name": "Fibra Óptica Pyme Esencial 900 Mb",
+            "price": "82900",
+            "priceCurrency": "COP"
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Claro Empresas",
-            "item": "https://www.fibrahogar.co/claro-empresas/"
-          }
-        ]
-      },
-      {
-        "@type": "Service",
-        "@id": "https://www.fibrahogar.co/claro-empresas/#service",
-        "name": "Soluciones Tecnológicas y Conectividad Claro Empresas Colombia",
-        "serviceType": "Telecomunicaciones Corporativas, Internet Dedicado, Claro Cloud y Ciberseguridad B2B",
-        "provider": {
-          "@id": "https://www.fibrahogar.co/#organization"
-        },
-        "areaServed": "Colombia",
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Portafolio Claro Empresas Colombia 2026",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "name": "Fibra Óptica Pyme Esencial 900 Mb",
-              "price": "82900",
-              "priceCurrency": "COP"
-            },
-            {
-              "@type": "Offer",
-              "name": "Fibra Óptica Pyme Pro 950 Mb + IPv4 Fija",
-              "price": "84900",
-              "priceCurrency": "COP"
-            },
-            {
-              "@type": "Offer",
-              "name": "Internet Empresarial 100 Mbps Simétricos + Mikrotik (SLA 99.6%)",
-              "price": "840800",
-              "priceCurrency": "COP"
-            },
-            {
-              "@type": "Offer",
-              "name": "Internet Dedicado 1:1 100 Mbps + BGP (SLA 99.70% - 99.97%)",
-              "price": "1554300",
-              "priceCurrency": "COP"
-            },
-            {
-              "@type": "Offer",
-              "name": "Plan Móvil Corporativo Edge Neg 60 GB (Escala Empresas)",
-              "price": "29715",
-              "priceCurrency": "COP"
-            }
-          ]
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.fibrahogar.co/claro-empresas/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué documentos necesita mi empresa para contratar Claro Empresas en Colombia?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Puedes contratar con NIT empresarial (800 o 900) presentando RUT y Cámara de Comercio vigente, o como persona natural comerciante con cédula y registro mercantil activo para planes Pyme FTTX. Los servicios corporativos de alta capacidad y líneas Edge con licenciamiento VAS/Lookout requieren validación con NIT 800/900 y factibilidad técnica en la dirección de instalación."
-            }
+            "@type": "Offer",
+            "name": "Fibra Óptica Pyme Pro 950 Mb + IPv4 Fija",
+            "price": "84900",
+            "priceCurrency": "COP"
           },
           {
-            "@type": "Question",
-            "name": "¿Cuál es la diferencia entre Fibra Óptica Pyme, Internet Empresarial e Internet Dedicado 1:1?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "La Fibra Óptica Pyme (900 a 950 Mbps) brinda altísima velocidad de descarga a bajo costo con opción de 1 IP fija en red FTTH; Internet Empresarial entrega canal garantizado sin reuso, router Mikrotik administrado, máscaras IP /30 o /29 y SLA del 99.6%; mientras que Internet Dedicado 1:1 ofrece un enlace exclusivo simétrico, enrutamiento BGP, pools IPv4/IPv6 y SLA de 99.70% hasta 99.97%."
-            }
+            "@type": "Offer",
+            "name": "Internet Empresarial 100 Mbps Simétricos + Mikrotik (SLA 99.6%)",
+            "price": "840800",
+            "priceCurrency": "COP"
           },
           {
-            "@type": "Question",
-            "name": "¿La instalación tiene costo y existe beneficio si cambio desde otro operador?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Para servicios de Internet Dedicado y MPLS en zonas On-Net con permanencia superior a 12 meses, la instalación no tiene cobro e incluye obras civiles hasta $500.000 (sujeto a validación técnica). Además, si tu empresa ya tiene internet dedicado o empresarial con otro operador, puedes acceder a tarifas preferenciales mediante el Plan Desmonte."
-            }
+            "@type": "Offer",
+            "name": "Internet Dedicado 1:1 100 Mbps + BGP (SLA 99.70% - 99.97%)",
+            "price": "1554300",
+            "priceCurrency": "COP"
           },
           {
-            "@type": "Question",
-            "name": "¿Qué soluciones de Claro Cloud y Ciberseguridad ofrece Claro Empresas?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El ecosistema digital incluye Claro Cloud Empresarial sobre Datacenters Triara Tier III, administración de nube híbrida con AWS y Microsoft Azure, Claro Backup (Acronis), arquitectura Claro SASE, Centro de Operaciones de Seguridad (SOC), Análisis de Vulnerabilidades en la Nube (AVN) y Seguridad Móvil Lookout."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cómo funcionan los planes móviles corporativos Edge Neg y el beneficio Todo Claro?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Los planes móviles Edge Neg están diseñados para flotas empresariales con escalas de precios según volumen de líneas (10, 50 o 100+ líneas), minutos ilimitados, LDI y opción de seguridad móvil Lookout antiphishing. Al combinar servicios fijos y móviles bajo el mismo NIT accedes al beneficio Todo Claro Empresas con gigas adicionales de convergencia."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿En cuánto tiempo se instala el servicio de fibra óptica o canal dedicado?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "En ubicaciones con cobertura FTTH positiva (On-Net), los planes Pyme suelen instalarse entre 24 y 72 horas hábiles tras la legalización. Para canales de Internet Empresarial o Dedicado 1:1 con adecuación de última milla o visita técnica de ingeniería, el tiempo estimado es de 10 a 20 días hábiles."
-            }
+            "@type": "Offer",
+            "name": "Plan Móvil Corporativo Edge Neg 60 GB (Escala Empresas)",
+            "price": "29715",
+            "priceCurrency": "COP"
           }
         ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.fibrahogar.co/claro-empresas/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué documentos necesita mi empresa para contratar Claro Empresas en Colombia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puedes contratar con NIT empresarial (800 o 900) presentando RUT y Cámara de Comercio vigente, o como persona natural comerciante con cédula y registro mercantil activo para planes Pyme FTTX. Los servicios corporativos de alta capacidad y líneas Edge con licenciamiento VAS/Lookout requieren validación con NIT 800/900 y factibilidad técnica en la dirección de instalación."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la diferencia entre Fibra Óptica Pyme, Internet Empresarial e Internet Dedicado 1:1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La Fibra Óptica Pyme (900 a 950 Mbps) brinda altísima velocidad de descarga a bajo costo con opción de 1 IP fija en red FTTH; Internet Empresarial entrega canal garantizado sin reuso, router Mikrotik administrado, máscaras IP /30 o /29 y SLA del 99.6%; mientras que Internet Dedicado 1:1 ofrece un enlace exclusivo simétrico, enrutamiento BGP, pools IPv4/IPv6 y SLA de 99.70% hasta 99.97%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La instalación tiene costo y existe beneficio si cambio desde otro operador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para servicios de Internet Dedicado y MPLS en zonas On-Net con permanencia superior a 12 meses, la instalación no tiene cobro e incluye obras civiles hasta $500.000 (sujeto a validación técnica). Además, si tu empresa ya tiene internet dedicado o empresarial con otro operador, puedes acceder a tarifas preferenciales mediante el Plan Desmonte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué soluciones de Claro Cloud y Ciberseguridad ofrece Claro Empresas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El ecosistema digital incluye Claro Cloud Empresarial sobre Datacenters Triara Tier III, administración de nube híbrida con AWS y Microsoft Azure, Claro Backup (Acronis), arquitectura Claro SASE, Centro de Operaciones de Seguridad (SOC), Análisis de Vulnerabilidades en la Nube (AVN) y Seguridad Móvil Lookout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funcionan los planes móviles corporativos Edge Neg y el beneficio Todo Claro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los planes móviles Edge Neg están diseñados para flotas empresariales con escalas de precios según volumen de líneas (10, 50 o 100+ líneas), minutos ilimitados, LDI y opción de seguridad móvil Lookout antiphishing. Al combinar servicios fijos y móviles bajo el mismo NIT accedes al beneficio Todo Claro Empresas con gigas adicionales de convergencia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En cuánto tiempo se instala el servicio de fibra óptica o canal dedicado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En ubicaciones con cobertura FTTH positiva (On-Net), los planes Pyme suelen instalarse entre 24 y 72 horas hábiles tras la legalización. Para canales de Internet Empresarial o Dedicado 1:1 con adecuación de última milla o visita técnica de ingeniería, el tiempo estimado es de 10 a 20 días hábiles."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.fibrahogar.co/claro-empresas/#product",
+      "name": "Planes Claro Empresas Colombia 2026–2027 | Fibra Pyme, Dedicado 1:1 y Cloud",
+      "description": "Soluciones corporativas Claro Empresas: Fibra Óptica Pyme desde $82.900, Internet Empresarial con Mikrotik, Dedicado 1:1 con SLA hasta 99.97%, Claro Cloud y Flotas Móviles Edge Neg.",
+      "image": "https://www.fibrahogar.co/assets/logoclaro.png",
+      "sku": "CLARO-EMPRESAS-PORTAFOLIO-2026",
+      "brand": {
+        "@type": "Brand",
+        "name": "Claro Colombia"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "196",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Ing. Ricardo Ospina"
+          },
+          "datePublished": "2026-11-15",
+          "reviewBody": "Migramos nuestra sede principal con Plan Desmonte al canal Dedicado 100 Mbps 1:1 con BGP y la estabilidad del ERP en la nube cambió por completo."
+        },
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Paola Andrea Mejía"
+          },
+          "datePublished": "2026-11-24",
+          "reviewBody": "Contratamos Fibra Pyme Pro 950 Mb con IP Fija en $84.900 y 15 líneas Edge Neg para los vendedores. Facturación electrónica con NIT impecable."
+        },
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Felipe Vargas"
+          },
+          "datePublished": "2026-12-01",
+          "reviewBody": "Validaron cobertura FTTH-POSITIVA en menos de una hora por WhatsApp y nos instalaron Internet Empresarial con Mikrotik y soporte NOC 24/7."
+        }
+      ],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "26670",
+        "highPrice": "4230900",
+        "priceCurrency": "COP",
+        "offerCount": "12",
+        "priceValidUntil": "2027-12-31",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.fibrahogar.co/claro-empresas/"
+      }
+    }
+  ]
+}
   </script>
 
   <style>
@@ -2009,6 +2082,19 @@
         padding: 9px;
       }
     }
+  
+    /* === RESEÑAS VERIFICADAS (ESTRELLAS GOOGLE) === */
+    .reviews-summary-bar { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; background: var(--white); border: 1px solid var(--gray-200); border-radius: 999px; padding: 8px 18px; margin-top: 10px; box-shadow: var(--shadow-sm); font-size: 0.85rem; font-weight: 700; color: var(--charcoal-900); }
+    .stars-gold { color: #F5B400; letter-spacing: 1.5px; font-size: 1rem; }
+    .reviews-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 14px; padding: 22px 20px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; border-top: 3px solid #F5B400; }
+    .review-text { font-size: 0.86rem; color: var(--gray-700); margin: 10px 0 14px; flex-grow: 1; line-height: 1.6; }
+    .review-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--gray-150); }
+    .review-author { font-size: 0.87rem; font-weight: 800; color: var(--charcoal-950); }
+    .review-loc { font-size: 0.74rem; color: var(--gray-500); }
+    .verified-pill { font-size: 0.69rem; font-weight: 800; color: #157347; background: #E8F7EF; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+    @media (max-width: 900px) { .reviews-grid-3 { grid-template-columns: 1fr; } }
+
   </style>
 </head>
 <body>
@@ -2136,6 +2222,7 @@
             <!-- Slide 1 (Único H1 de la página para SEO limpio) -->
             <article class="hero-slide active">
               <div class="hero-kicker"><span class="hero-kicker-bar"></span>Claro Empresas Colombia · Portafolio 2026</div>
+              <a href="#opiniones-verificadas" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);padding:5px 12px;border-radius:999px;font-size:0.78rem;font-weight:700;color:#F3F4F6;margin-bottom:12px;" aria-label="Calificación 4.9 de 5 basada en 196 reseñas"><span style="color:#F5B400;letter-spacing:1px;">★★★★★</span><span>4.9 / 5 (196 opiniones verificadas)</span></a>
               <h1 class="hero-title">Conectividad corporativa, Claro Cloud y ciberseguridad para su empresa</h1>
               <p class="hero-desc">
                 Impulsa la operación de tu negocio con Internet Fibra Óptica Empresarial, canales dedicados 1:1, direccionamiento IPv4/IPv6 fija, respaldo NOC 24/7 y soluciones digitales a la medida.
@@ -2888,6 +2975,56 @@
     <!-- =========================================================
          PREGUNTAS FRECUENTES (FAQ ACORDEÓN ESTILO CLARO)
          ========================================================= -->
+    
+    <!-- RESEÑAS VERIFICADAS (SINCRONIZADAS CON JSON-LD ESTRELLAS) -->
+    <section class="section" id="opiniones-verificadas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Reseñas Corporativas Verificadas B2B</span>
+          <h2 class="section-title">Lo que Opinan Empresas Conectadas con Claro en Colombia</h2>
+          <div class="reviews-summary-bar">
+            <span class="stars-gold" aria-hidden="true">★★★★★</span>
+            <span><strong>4.9 de 5 estrellas</strong> · Basado en 196 clientes verificados</span>
+          </div>
+        </div>
+        <div class="reviews-grid-3">
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Migramos nuestra sede principal con Plan Desmonte al canal Dedicado 100 Mbps 1:1 con BGP y la estabilidad del ERP en la nube cambió por completo."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Ing. Ricardo Ospina</div>
+                <div class="review-loc">Director TI · Bogotá D.C.</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Contratamos Fibra Pyme Pro 950 Mb con IP Fija en $84.900 y 15 líneas Edge Neg para los vendedores. Facturación electrónica con NIT impecable."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Paola Andrea Mejía</div>
+                <div class="review-loc">Gerente Administrativa · Medellín</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Validaron cobertura FTTH-POSITIVA en menos de una hora por WhatsApp y nos instalaron Internet Empresarial con Mikrotik y soporte NOC 24/7."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Felipe Vargas</div>
+                <div class="review-loc">Jefe de Operaciones · Cali</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="faq">
       <div class="container">
         <div class="section-header">

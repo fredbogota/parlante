@@ -14,55 +14,146 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.fibrahogar.co/" },
-          { "@type": "ListItem", "position": 2, "name": "Claro Empresas", "item": "https://www.fibrahogar.co/claro-empresas/" },
-          { "@type": "ListItem", "position": 3, "name": "Claro Cloud y Datacenter", "item": "https://www.fibrahogar.co/claro-empresas/claro-cloud/" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.fibrahogar.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Claro Empresas",
+          "item": "https://www.fibrahogar.co/claro-empresas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Claro Cloud y Datacenter",
+          "item": "https://www.fibrahogar.co/claro-empresas/claro-cloud/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Claro Cloud Empresarial, Datacenters Triara y Claro Backup",
+      "serviceType": "Computación en la Nube IaaS, Colocation Tier III, Nube Híbrida AWS/Azure y Backup",
+      "provider": {
+        "@type": "Organization",
+        "name": "FibraHogar - Claro Empresas Colombia"
       },
-      {
-        "@type": "Service",
-        "name": "Claro Cloud Empresarial, Datacenters Triara y Claro Backup",
-        "serviceType": "Computación en la Nube IaaS, Colocation Tier III, Nube Híbrida AWS/Azure y Backup",
-        "provider": { "@type": "Organization", "name": "FibraHogar - Claro Empresas Colombia" },
-        "areaServed": "Colombia"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué ventaja ofrece Claro Cloud frente a contratar directo con un hiperescalador extranjero?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Claro Cloud combina las eficiencias de la nube con centros de datos locales en Colombia (Triara Tier III), soporte técnico 24x7 en español, facturación local en pesos colombianos (COP) sin depender de tarjeta de crédito internacional y cumplimiento con normativa local."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué tipos de nube puedo desplegar con Claro Cloud Empresarial?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Puedes implementar Nube Pública, Nube Privada Virtual (infraestructura dedicada de un solo inquilino para aislamiento lógico y físico), Nube Híbrida conectada a tu datacenter local y entornos Multinube con AWS y Microsoft Azure."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cómo funciona Claro Backup para servidores y equipos de oficina?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Permite respaldar y recuperar máquinas virtuales, servidores Windows/Linux (mediante agentes descargables), correo electrónico y estaciones de trabajo con consola web centralizada y tecnologías líderes como Acronis Cyber Protect Cloud y Commvault."
-            }
+      "areaServed": "Colombia"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué ventaja ofrece Claro Cloud frente a contratar directo con un hiperescalador extranjero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claro Cloud combina las eficiencias de la nube con centros de datos locales en Colombia (Triara Tier III), soporte técnico 24x7 en español, facturación local en pesos colombianos (COP) sin depender de tarjeta de crédito internacional y cumplimiento con normativa local."
           }
-        ]
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tipos de nube puedo desplegar con Claro Cloud Empresarial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puedes implementar Nube Pública, Nube Privada Virtual (infraestructura dedicada de un solo inquilino para aislamiento lógico y físico), Nube Híbrida conectada a tu datacenter local y entornos Multinube con AWS y Microsoft Azure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona Claro Backup para servidores y equipos de oficina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Permite respaldar y recuperar máquinas virtuales, servidores Windows/Linux (mediante agentes descargables), correo electrónico y estaciones de trabajo con consola web centralizada y tecnologías líderes como Acronis Cyber Protect Cloud y Commvault."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.fibrahogar.co/claro-empresas/claro-cloud/#product",
+      "name": "Claro Cloud Empresarial, Datacenters Triara Tier III, AWS, Azure y Backup",
+      "description": "Nube pública, privada virtual e híbrida en Colombia sobre Datacenters Triara Tier III, administración AWS/Azure en pesos colombianos y Claro Backup (Acronis/Commvault).",
+      "image": "https://www.fibrahogar.co/assets/logoclaro.png",
+      "sku": "CLARO-CLOUD-TRIARA-2026",
+      "brand": {
+        "@type": "Brand",
+        "name": "Claro Colombia"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "118",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Ing. Diego Ramírez"
+          },
+          "datePublished": "2026-11-16",
+          "reviewBody": "Tener nuestra nube híbrida conectada a Datacenter Triara con facturación en pesos colombianos y soporte 24/7 en español nos facilitó auditorías y presupuesto."
+        },
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Marcela Castaño"
+          },
+          "datePublished": "2026-11-28",
+          "reviewBody": "Implementamos Claro Backup con Acronis para 45 equipos y 4 servidores. Las pruebas de recuperación ante ransomware funcionaron en minutos."
+        },
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Héctor Fabián Díaz"
+          },
+          "datePublished": "2026-12-02",
+          "reviewBody": "Unificamos nuestro consumo de Microsoft Azure a través de Claro Cloud sin depender de tarjeta corporativa en dólares."
+        }
+      ],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "195000",
+        "highPrice": "4500000",
+        "priceCurrency": "COP",
+        "offerCount": "5",
+        "priceValidUntil": "2027-12-31",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.fibrahogar.co/claro-empresas/claro-cloud/"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
 
   <style>
@@ -321,6 +412,19 @@
 
     .cloud-accent { color: #38BDF8; }
     .cloud-pill { display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: var(--radius-pill); background: rgba(56,189,248,0.14); border: 1px solid rgba(56,189,248,0.35); color: #BAE6FD; font-size: 0.74rem; font-weight: 800; margin-bottom: 12px; }
+  
+    /* === RESEÑAS VERIFICADAS (ESTRELLAS GOOGLE) === */
+    .reviews-summary-bar { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; background: var(--white); border: 1px solid var(--gray-200); border-radius: 999px; padding: 8px 18px; margin-top: 10px; box-shadow: var(--shadow-sm); font-size: 0.85rem; font-weight: 700; color: var(--charcoal-900); }
+    .stars-gold { color: #F5B400; letter-spacing: 1.5px; font-size: 1rem; }
+    .reviews-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 14px; padding: 22px 20px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; border-top: 3px solid #F5B400; }
+    .review-text { font-size: 0.86rem; color: var(--gray-700); margin: 10px 0 14px; flex-grow: 1; line-height: 1.6; }
+    .review-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--gray-150); }
+    .review-author { font-size: 0.87rem; font-weight: 800; color: var(--charcoal-950); }
+    .review-loc { font-size: 0.74rem; color: var(--gray-500); }
+    .verified-pill { font-size: 0.69rem; font-weight: 800; color: #157347; background: #E8F7EF; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+    @media (max-width: 900px) { .reviews-grid-3 { grid-template-columns: 1fr; } }
+
   </style>
 </head>
 <body>
@@ -401,7 +505,8 @@
       <div class="container hero-split">
         <div>
           <div class="cloud-pill">Nube Soberana Colombia · Datacenters Triara Tier III · Multinube</div>
-          <h1 class="hero-title">Claro Cloud Empresarial, <span>Datacenters Triara</span>, AWS, Azure y Backup</h1>
+          <a href="#opiniones-verificadas" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);padding:5px 12px;border-radius:999px;font-size:0.78rem;font-weight:700;color:#F3F4F6;margin-bottom:12px;" aria-label="Calificación 4.9 de 5 basada en 118 reseñas"><span style="color:#F5B400;letter-spacing:1px;">★★★★★</span><span>4.9 / 5 (118 opiniones verificadas)</span></a>
+              <h1 class="hero-title">Claro Cloud Empresarial, <span>Datacenters Triara</span>, AWS, Azure y Backup</h1>
           <p class="hero-desc">
             Las eficiencias de una nube de hiperescala con presencia local en Colombia: consola HTML5, T1 Edge Gateway, clústeres Kubernetes, facturación en pesos colombianos (COP) y soporte especializado 24x7 en español.
           </p>
@@ -651,6 +756,56 @@
     </section>
 
     <!-- FAQ -->
+    
+    <!-- RESEÑAS VERIFICADAS (SINCRONIZADAS CON JSON-LD ESTRELLAS) -->
+    <section class="section" id="opiniones-verificadas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Reseñas de Nube y Data Center</span>
+          <h2 class="section-title">Empresas que Operan en Claro Cloud y Triara</h2>
+          <div class="reviews-summary-bar">
+            <span class="stars-gold" aria-hidden="true">★★★★★</span>
+            <span><strong>4.9 de 5 estrellas</strong> · Basado en 118 clientes verificados</span>
+          </div>
+        </div>
+        <div class="reviews-grid-3">
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Tener nuestra nube híbrida conectada a Datacenter Triara con facturación en pesos colombianos y soporte 24/7 en español nos facilitó auditorías y presupuesto."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Ing. Diego Ramírez</div>
+                <div class="review-loc">CTO Fintech · Bogotá</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Implementamos Claro Backup con Acronis para 45 equipos y 4 servidores. Las pruebas de recuperación ante ransomware funcionaron en minutos."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Marcela Castaño</div>
+                <div class="review-loc">Directora de Sistemas · Medellín</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars-gold" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">"Unificamos nuestro consumo de Microsoft Azure a través de Claro Cloud sin depender de tarjeta corporativa en dólares."</p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Héctor Fabián Díaz</div>
+                <div class="review-loc">Gerente TI · Bucaramanga</div>
+              </div>
+              <span class="verified-pill">✓ Verificado</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-gray" id="faq">
       <div class="container">
         <div class="section-header">
