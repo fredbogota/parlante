@@ -4,21 +4,33 @@
   <!-- PORTADA PRINCIPAL -->
   <url>
     <loc>https://www.fibrahogar.co/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- ECOSISTEMA CLARO HOGAR, LOCAL Y SOPORTE -->
+  <!-- ECOSISTEMA CLARO HOGAR, CIUDADES Y SOPORTE -->
   <url>
     <loc>https://www.fibrahogar.co/internet-hogar/fibra-claro/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://www.fibrahogar.co/claro-bogota/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://www.fibrahogar.co/claro-medellin/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.fibrahogar.co/claro-cali/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
