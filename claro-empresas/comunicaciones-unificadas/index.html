@@ -3,11 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Comunicaciones Unificadas Claro Empresas 2026–2027 | Claro CX, Troncales SIP, Salas Inteligentes y DaaS</title>
-  <meta name="description" content="Colaboración y Voz Claro Empresas Colombia: Comunicaciones Unificadas en la nube, Claro Customer Experience (CX) con IA, Salas Inteligentes, Troncales SIP/E1, PBX Distribuido, Equipos DaaS, TV Multipunto y Soluciones por Sector." />
+  <title>Troncales SIP y Comunicaciones Unificadas Claro | Claro CX</title>
+  <meta name="description" content="Telefonía empresarial Claro: Troncales SIP y PBX, Claro CX omnicanal con IA, Salas Inteligentes, Equipos DaaS y TV Multipunto para hoteles y clínicas." />
   <meta name="keywords" content="comunicaciones unificadas claro, claro customer experience cx, troncales sip claro empresas, salas inteligentes claro, pbx distribuido claro, equipos daas claro, tv multipunto hoteles claro" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://www.fibrahogar.co/claro-empresas/comunicaciones-unificadas/" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FibraHogar - Claro Empresas Colombia" />
+  <meta property="og:title" content="Troncales SIP y Comunicaciones Unificadas Claro | Claro CX" />
+  <meta property="og:description" content="Telefonía empresarial Claro: Troncales SIP y PBX, Claro CX omnicanal con IA, Salas Inteligentes, Equipos DaaS y TV Multipunto para hoteles y clínicas." />
+  <meta property="og:url" content="https://www.fibrahogar.co/claro-empresas/comunicaciones-unificadas/" />
+  <meta property="og:image" content="https://www.fibrahogar.co/claro-empresas/assets/Claro-Empresas.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Troncales SIP y Comunicaciones Unificadas Claro | Claro CX" />
+  <meta name="twitter:description" content="Telefonía empresarial Claro: Troncales SIP y PBX, Claro CX omnicanal con IA, Salas Inteligentes, Equipos DaaS y TV Multipunto para hoteles y clínicas." />
   <link rel="icon" href="/assets/logoclaro.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -513,6 +523,10 @@
             Centraliza llamadas, mensajería, atención omnicanal con IA, Salas Inteligentes, telefonía empresarial SIP/PBX, equipos tecnológicos DaaS y soluciones digitales especializadas por sector económico.
           </p>
 
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;">
+            <a href="https://wa.me/573222101716?text=Hola%2C%20quiero%20cotizar%20soluciones%20de%20Claro%20Empresas%20en%20Colombia." target="_blank" rel="noopener noreferrer" class="btn-pill-red" style="background:#1DA851;border-color:#1DA851;">💬 Cotizar por WhatsApp Ya</a>
+            <a href="#cotizador" class="btn-hero-secondary">Validar Cobertura NIT</a>
+          </div>
           <form class="callback-box" id="pageCallbackForm" data-topic="Comunicaciones Unificadas / Voz SIP Claro">
             <div class="callback-hint"><svg width="14" height="14" viewBox="0 0 24 24" fill="#1DA851" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/></svg> Consultor de Colaboración y Voz vía WhatsApp (+57 322 210 1716): te llamamos ahora</div>
             <div class="callback-row">
@@ -938,8 +952,7 @@
           const phone = document.getElementById('cbPhone').value.trim();
           const topic = cbForm.dataset.topic || 'Claro Empresas';
           abrirWhatsApp(`Hola, solicito que me llamen ahora sobre *${topic}*.
-• *Mi teléfono:* ${phone}
-• *Página:* ${window.location.pathname}`);
+• *Mi teléfono:* ${phone}\n• *Página:* ${window.location.pathname}`);
         });
       }
       const leadForm = document.getElementById('pageLeadForm');
@@ -954,20 +967,13 @@
           const extra = document.getElementById('fExtra') ? document.getElementById('fExtra').value : '';
           const tel = document.getElementById('fTel').value.trim();
           const topic = leadForm.dataset.topic || 'Claro Empresas';
-          let msg = `Hola, solicito cotización formal *${topic}*:
-` +
-                    `• *Empresa:* ${emp}
-` +
-                    `• *Documento:* ${doc}
-` +
-                    `• *Ciudad:* ${ciudad}
-`;
-          if (dir) msg += `• *Dirección (Validar FTTH/On-Net):* ${dir}
-`;
-          msg += `• *Solución:* ${srv}
-`;
-          if (extra) msg += `• *Detalle:* ${extra}
-`;
+          let msg = `Hola, solicito cotización formal *${topic}*:\n` +
+                    `• *Empresa:* ${emp}\n` +
+                    `• *Documento:* ${doc}\n` +
+                    `• *Ciudad:* ${ciudad}\n`;
+          if (dir) msg += `• *Dirección (Validar FTTH/On-Net):* ${dir}\n`;
+          msg += `• *Solución:* ${srv}\n`;
+          if (extra) msg += `• *Detalle:* ${extra}\n`;
           msg += `• *Celular:* ${tel}`;
           abrirWhatsApp(msg);
         });
