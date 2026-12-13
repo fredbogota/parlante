@@ -17,7 +17,7 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://www.fibrahogar.co/claro-medellin/</loc> 
+    <loc>https://www.fibrahogar.co/claro-medellin/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -76,25 +76,25 @@
   </url>
   <url>
     <loc>https://www.fibrahogar.co/internet-hogar/internet-hogar-precios/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://www.fibrahogar.co/internet-hogar/planes-fibra-optica/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://www.fibrahogar.co/internet-hogar/fibra-movistar/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://www.fibrahogar.co/internet-hogar/internet-hogar-para-gamers/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
@@ -106,9 +106,9 @@
   </url>
   <url>
     <loc>https://www.fibrahogar.co/PQR/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
   </url>
 
   <!-- BLOG Y LEGALES -->

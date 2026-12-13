@@ -1,8 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /*.zip$
+Disallow: /COPIADOR-RAPIDO-6-PAGINAS.html
 
 User-agent: Googlebot
 Allow: /
+Disallow: /*.zip$
+Disallow: /COPIADOR-RAPIDO-6-PAGINAS.html
 
 User-agent: Bingbot
 Allow: /
