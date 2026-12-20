@@ -130,6 +130,9 @@
           "@type": "City",
           "name": "Rionegro"
         }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61594356849871"
       ]
     },
     {
@@ -569,21 +572,33 @@
       .wa-float { display: none; }
       .mobile-sticky { display: grid; grid-template-columns: 1fr 1.25fr; }
     }
+  
+    .top-social-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .top-fb { display: inline-flex; align-items: center; gap: 5px; color: #93C5FD; font-weight: 700; white-space: nowrap; transition: color .2s; }
+    .top-fb:hover { color: #FFF; }
+    .btn-fb { background: #1877F2; color: #FFF; }
+    .btn-fb:hover { background: #145DBF; color: #FFF; }
+    .footer-social-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
   </style>
 </head>
 <body>
   <div class="top-bar">
     <div class="container top-bar-inner">
       <ul class="city-nav">
-        <li><a href="/">Inicio FibraHogar</a></li>
+        <li><a href="/">FibraHogar</a></li>
         <li><a href="/internet-hogar/fibra-claro/">Claro Nacional</a></li>
-        <li><a href="/claro-bogota/">Claro Bogotá</a></li>
-        <li><a href="/claro-medellin/" class="active" aria-current="page">Internet Medellín</a></li>
-        <li><a href="/claro-cali/">Claro Cali</a></li>
-        <li><a href="/claro-empresas/">Claro Empresas</a></li>
-        <li><a href="/pqr-claro/">PQR Claro</a></li>
+        <li><a href="/claro-bogota/">Bogotá</a></li>
+        <li><a href="/claro-medellin/" class="active" aria-current="page">Medellín</a></li>
+        <li><a href="/claro-cali/">Cali</a></li>
+        <li><a href="/claro-barranquilla/">Barranquilla</a></li>
+        <li><a href="/claro-bucaramanga/">Bucaramanga</a></li>
+        <li><a href="/claro-cartagena/">Cartagena</a></li>
+        <li><a href="/claro-pereira/">Pereira</a></li>
+        <li><a href="/claro-villavicencio/">Villavicencio</a></li>
+        <li><a href="/claro-empresas/">Empresas</a></li>
+        <li><a href="/pqr-claro/">PQR</a></li>
       </ul>
-      <a class="top-wa" href="https://wa.me/573222101716?text=Hola%2C%20busco%20internet%20hogar%20en%20Medell%C3%ADn%20y%20quiero%20validar%20cobertura%20y%20planes%202026." target="_blank" rel="noopener noreferrer">WhatsApp Medellín: +57 322 210 1716</a>
+      <div class="top-social-right"><a class="top-fb" href="https://www.facebook.com/profile.php?id=61594356849871" target="_blank" rel="noopener noreferrer" aria-label="Facebook Oficial FibraHogar"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/></svg> Facebook</a><a class="top-wa" href="https://wa.me/573222101716?text=Hola%2C%20busco%20internet%20hogar%20en%20Medell%C3%ADn%20y%20quiero%20validar%20cobertura%20y%20planes%202026." target="_blank" rel="noopener noreferrer">WhatsApp Medellín: +57 322 210 1716</a></div>
     </div>
   </div>
 
@@ -1353,10 +1368,14 @@
           <h2>Otras Ciudades y Comparativas de Internet Hogar</h2>
         </div>
         <div class="interlink-grid">
-          <a href="/internet-hogar/fibra-claro/" class="interlink-card"><strong>Catálogo Nacional Claro</strong><p>Precios 2026 en +110 municipios de Colombia, guía por estrato y planes FTTH.</p><span>Ver Catálogo Nacional →</span></a>
-          <a href="/" class="interlink-card"><strong>Comparar Movistar / Tigo</strong><p>Revisa también planes Movistar y Tigo 500/900 MB desde $62.826/mes.</p><span>Ir a Comparativa →</span></a>
-          <a href="/claro-bogota/" class="interlink-card"><strong>Internet Claro Bogotá</strong><p>Fibra Óptica en las 20 localidades de Bogotá D.C., Chía y Soacha.</p><span>Ver Claro Bogotá →</span></a>
-          <a href="/claro-cali/" class="interlink-card"><strong>Internet Claro Cali</strong><p>Cobertura en Pance, Ciudad Jardín, Valle del Lili, Granada y Jamundí.</p><span>Ver Claro Cali →</span></a>
+          <a href="/internet-hogar/fibra-claro/" class="interlink-card"><strong>Catálogo Nacional Claro</strong><p>Precios 2026 en +110 municipios de Colombia, guía por estrato y comparativa FTTH vs HFC.</p><span>Ver Catálogo Nacional →</span></a>
+          <a href="/claro-bogota/" class="interlink-card"><strong>Internet Claro Bogotá</strong><p>Bogotá D.C., Chía, Cajicá, Soacha y Sabana.</p><span>Ver Claro Bogotá →</span></a>
+          <a href="/claro-cali/" class="interlink-card"><strong>Internet Claro Cali</strong><p>Sur, Oeste y Norte de Cali, Jamundí, Palmira y Yumbo.</p><span>Ver Claro Cali →</span></a>
+          <a href="/claro-barranquilla/" class="interlink-card"><strong>Internet Claro Barranquilla</strong><p>Riomar, Alto Prado, Buenavista, Soledad y Puerto Colombia.</p><span>Ver Claro Barranquilla →</span></a>
+          <a href="/claro-bucaramanga/" class="interlink-card"><strong>Internet Claro Bucaramanga</strong><p>Cabecera, Real de Minas, Floridablanca, Girón y Piedecuesta.</p><span>Ver Claro Bucaramanga →</span></a>
+          <a href="/claro-cartagena/" class="interlink-card"><strong>Internet Claro Cartagena</strong><p>Bocagrande, Manga, Crespo, Serena del Mar y Turbaco.</p><span>Ver Claro Cartagena →</span></a>
+          <a href="/claro-pereira/" class="interlink-card"><strong>Internet Claro Pereira</strong><p>Álamos, Pinares, Cerritos, Dosquebradas y Santa Rosa.</p><span>Ver Claro Pereira →</span></a>
+          <a href="/claro-villavicencio/" class="interlink-card"><strong>Internet Claro Villavicencio</strong><p>Barzal, Buque, La Esperanza, Amarilo, Acacías y Restrepo.</p><span>Ver Claro Villavicencio →</span></a>
         </div>
       </div>
     </section>
@@ -1388,15 +1407,20 @@
         <div>
           <h4>Internet Medellín · FibraHogar.co</h4>
           <p style="font-size:0.84rem;margin-bottom:12px;">Canal comercial especializado en validación de cobertura e instalación de Fibra Óptica Claro 900 Megas en las 16 comunas de Medellín, los 10 municipios del Valle de Aburrá y Oriente antioqueño.</p>
-          <a href="https://wa.me/573222101716?text=Hola%2C%20busco%20internet%20hogar%20en%20Medell%C3%ADn%20y%20quiero%20validar%20cobertura." target="_blank" rel="noopener noreferrer" class="btn btn-wa" style="padding:9px 16px;font-size:0.82rem;">WhatsApp: +57 322 210 1716</a>
+          <div class="footer-social-row"><a href="https://wa.me/573222101716?text=Hola%2C%20busco%20internet%20hogar%20en%20Medell%C3%ADn%20y%20quiero%20validar%20cobertura." target="_blank" rel="noopener noreferrer" class="btn btn-wa" style="padding:9px 16px;font-size:0.82rem;">WhatsApp: +57 322 210 1716</a><a href="https://www.facebook.com/profile.php?id=61594356849871" target="_blank" rel="noopener noreferrer" class="btn btn-fb" style="padding:9px 15px;font-size:0.8rem;"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/></svg> Facebook Oficial</a></div>
         </div>
         <div>
           <h4>Ciudades Claro Hogar</h4>
           <ul>
-            <li><a href="/claro-bogota/">Cobertura Claro Bogotá</a></li>
-            <li><a href="/claro-medellin/">Internet Claro Medellín</a></li>
-            <li><a href="/claro-cali/">Cobertura Claro Cali</a></li>
             <li><a href="/internet-hogar/fibra-claro/">Catálogo Nacional Claro</a></li>
+            <li><a href="/claro-bogota/">Internet Claro Bogotá</a></li>
+            <li><a href="/claro-medellin/">Internet Claro Medellín</a></li>
+            <li><a href="/claro-cali/">Internet Claro Cali</a></li>
+            <li><a href="/claro-barranquilla/">Internet Claro Barranquilla</a></li>
+            <li><a href="/claro-bucaramanga/">Internet Claro Bucaramanga</a></li>
+            <li><a href="/claro-cartagena/">Internet Claro Cartagena</a></li>
+            <li><a href="/claro-pereira/">Internet Claro Pereira</a></li>
+            <li><a href="/claro-villavicencio/">Internet Claro Villavicencio</a></li>
           </ul>
         </div>
         <div>
@@ -1414,6 +1438,7 @@
             <li><a href="/">Inicio FibraHogar.co</a></li>
             <li><a href="/pqr-claro/">Radicar PQR Claro</a></li>
             <li><a href="/internet-hogar/internet-hogar-precios/">Precios Internet Hogar</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61594356849871" target="_blank" rel="noopener noreferrer">Facebook FibraHogar</a></li>
             <li><a href="/terminos-y-condiciones/">Términos y Condiciones</a></li>
           </ul>
         </div>
